@@ -63225,27 +63225,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -3.7351,
-     40.3163
-    ]
-   },
-   "properties": {
-    "nombre": "EIPR El Pais de las Maravillas",
-    "direccion": "Calle del Alcalde Ángel Arroyo, 10",
-    "poblacion": "Getafe",
-    "municipio": "Getafe",
-    "codigo_postal": "28904",
-    "latitud": "40.3163",
-    "longitud": "-3.7351",
-    "tipo_centro": "Escuela Infantil Privada",
-    "codigo": "28073227"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -3.6815,
      40.4573
     ]
@@ -78915,6 +78894,69 @@
     "longitud": "-3.8357",
     "tipo_centro": "Centro Docente Extranjero en España",
     "codigo": "28083506"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7198,
+     40.6019
+    ]
+   },
+   "properties": {
+    "nombre": "CPR FPE Aula 3 Formación",
+    "direccion": "Ronda de Poniente, 15",
+    "poblacion": "Tres Cantos",
+    "municipio": "Tres Cantos",
+    "codigo_postal": "28760",
+    "latitud": "40.6019",
+    "longitud": "-3.7198",
+    "tipo_centro": "Centro Privado de Formación Profesional Específica",
+    "codigo": "28083518"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7453,
+     40.273
+    ]
+   },
+   "properties": {
+    "nombre": "CPR FPE Cronox Zentro",
+    "direccion": "Paseo de Tiselius, 5",
+    "poblacion": "Getafe",
+    "municipio": "Getafe",
+    "codigo_postal": "28906",
+    "latitud": "40.273",
+    "longitud": "-3.7453",
+    "tipo_centro": "Centro Privado de Formación Profesional Específica",
+    "codigo": "28083521"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.9419,
+     40.4672
+    ]
+   },
+   "properties": {
+    "nombre": "CAU EL MUS Escuela de Música Sek el Castillo",
+    "direccion": "Calle Castillo de Manzanares, S/N",
+    "poblacion": "Villanueva de la Cañada",
+    "municipio": "Villanueva de la Cañada",
+    "codigo_postal": "28692",
+    "latitud": "40.4672",
+    "longitud": "-3.9419",
+    "tipo_centro": "Centro Autorizado Elemental de Música",
+    "codigo": "28083531"
    }
   },
   {

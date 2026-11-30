@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "fuente": {
   "url": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/centros_docentes_no_universit/es_euskadi/adjuntos/dirgennouniv.csv",
-  "actualizado": "2026-11-16"
+  "actualizado": "2026-11-23"
  },
  "features": [
   {
@@ -7880,27 +7880,6 @@
     "longitud": "-2.0102519",
     "tipo_centro": "Centro Privado de Educación Infantil, Primaria y Secundaria",
     "codigo": "012507"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -1.9197715,
-     43.3181354
-    ]
-   },
-   "properties": {
-    "nombre": "CPEIPS La Anunciata",
-    "direccion": "Lorete Bidea, 2",
-    "poblacion": "Donostia / San Sebastián",
-    "municipio": "Donostia / San Sebastián",
-    "codigo_postal": "20017",
-    "latitud": "43.3181354",
-    "longitud": "-1.9197715",
-    "tipo_centro": "Centro Privado de Educación Infantil, Primaria y Secundaria",
-    "codigo": "012512"
    }
   },
   {
@@ -19444,7 +19423,7 @@
     ]
    },
    "properties": {
-    "nombre": "CPES Ibaiondo Lanbide Ikastegia S.L.",
+    "nombre": "CPES Ibaiondo",
     "direccion": "Plaza Ibaiondo, 2",
     "poblacion": "Leioa",
     "municipio": "Leioa",

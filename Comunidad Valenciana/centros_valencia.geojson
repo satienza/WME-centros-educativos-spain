@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "fuente": {
   "url": "https://dadesobertes.gva.es/dataset/68eb1d94-76d3-4305-8507-e1aab7717d0e/resource/1aa53c3a-4639-41aa-ac85-d58254c428c0/download/centros-docentes-de-la-comunitat-valenciana.csv",
-  "actualizado": "2026-11-22T16:35:02.719622"
+  "actualizado": "2026-11-29T16:35:02.764482"
  },
  "features": [
   {
@@ -7246,7 +7246,7 @@
     "codigo_postal": "03001",
     "latitud": "38.345384",
     "longitud": "-0.485126",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03009300"
    }
   },
@@ -7267,7 +7267,7 @@
     "codigo_postal": "03202",
     "latitud": "38.266493",
     "longitud": "-0.695876",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03009312"
    }
   },
@@ -8023,7 +8023,7 @@
     "codigo_postal": "03005",
     "latitud": "38.35457",
     "longitud": "-0.507409",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03010041"
    }
   },
@@ -8919,14 +8919,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Juana Francés",
+    "nombre": "Centre Públic Epa Juana Francés",
     "direccion": "Carrer Capitán Segarra, 30",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03004",
     "latitud": "38.350833",
     "longitud": "-0.487167",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03010715"
    }
   },
@@ -9129,14 +9129,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Orosia Silvestre",
+    "nombre": "Centre Públic Epa Orosia Silvestre",
     "direccion": "Passatge del Viaducte, 1",
     "poblacion": "Alcoi",
     "municipio": "Alcoi",
     "codigo_postal": "03801",
     "latitud": "38.699004",
     "longitud": "-0.468998",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03010855"
    }
   },
@@ -9150,14 +9150,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Mercè Rodoreda",
+    "nombre": "Centre Públic Epa Mercè Rodoreda",
     "direccion": "Carrer Portes Tafulles, S/N",
     "poblacion": "Elx",
     "municipio": "Elx",
     "codigo_postal": "03203",
     "latitud": "38.257939",
     "longitud": "-0.697913",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03010867"
    }
   },
@@ -9283,7 +9283,7 @@
     "codigo_postal": "03202",
     "latitud": "38.266644",
     "longitud": "-0.69661",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03010971"
    }
   },
@@ -9360,14 +9360,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal José García, el Mestre",
+    "nombre": "Centre Epa Municipal José García, el Mestre",
     "direccion": "Carrer Castaños, 10",
     "poblacion": "Santa Pola",
     "municipio": "Santa Pola",
     "codigo_postal": "03130",
     "latitud": "38.191716",
     "longitud": "-0.553332",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03011021"
    }
   },
@@ -10305,14 +10305,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Antonio Porpetta",
+    "nombre": "Centro Público Epa Antonio Porpetta",
     "direccion": "Carrer Águilas (Antiguo CEIP el Seráfico), 1",
     "poblacion": "Elda",
     "municipio": "Elda",
     "codigo_postal": "03600",
     "latitud": "38.487151",
     "longitud": "-0.799463",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03011771"
    }
   },
@@ -10375,7 +10375,7 @@
     "codigo_postal": "03206",
     "latitud": "38.270872",
     "longitud": "-0.703771",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03011811"
    }
   },
@@ -11460,14 +11460,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Babel",
+    "nombre": "Centre Públic Epa Babel",
     "direccion": "Avinguda Alcalde Lorenzo Carbonell, 16",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03007",
     "latitud": "38.339548",
     "longitud": "-0.504481",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012864"
    }
   },
@@ -11481,14 +11481,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Barrio Tómbola",
+    "nombre": "Centre Públic Epa Barrio Tómbola",
     "direccion": "Travessia Virgen del Puig, 17",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03009",
     "latitud": "38.368512",
     "longitud": "-0.5005",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012876"
    }
   },
@@ -11502,14 +11502,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA F. Giner de los Ríos",
+    "nombre": "Centre Públic Epa F. Giner de los Ríos",
     "direccion": "Carrer Doctor Clavero, 4",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03013",
     "latitud": "38.355086",
     "longitud": "-0.474641",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012888"
    }
   },
@@ -11523,14 +11523,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Profesor Alberto Barrios",
+    "nombre": "Centre Públic Epa Profesor Alberto Barrios",
     "direccion": "Plaça Escuelas, 5",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03011",
     "latitud": "38.376057",
     "longitud": "-0.492034",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012891"
    }
   },
@@ -11544,14 +11544,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Río Tarafa",
+    "nombre": "Centro Público Epa Río Tarafa",
     "direccion": "Carrer Santander, 4",
     "poblacion": "Aspe",
     "municipio": "Aspe",
     "codigo_postal": "03680",
     "latitud": "38.342468",
     "longitud": "-0.764237",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012906"
    }
   },
@@ -11565,14 +11565,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Benidorm",
+    "nombre": "Centre Públic Epa Benidorm",
     "direccion": "Carrer de les Escoles, 2A",
     "poblacion": "Benidorm",
     "municipio": "Benidorm",
     "codigo_postal": "03501",
     "latitud": "38.539548",
     "longitud": "-0.131098",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012918"
    }
   },
@@ -11586,14 +11586,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Beniassent",
+    "nombre": "Centre Públic Epa Beniassent",
     "direccion": "Avinguda País Valencià, 147",
     "poblacion": "Cocentaina",
     "municipio": "Cocentaina",
     "codigo_postal": "03820",
     "latitud": "38.735021",
     "longitud": "-0.441508",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012921"
    }
   },
@@ -11607,14 +11607,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA el Puntal",
+    "nombre": "Centre Públic Epa el Puntal",
     "direccion": "Carrer Valencia, 15",
     "poblacion": "Crevillent",
     "municipio": "Crevillent",
     "codigo_postal": "03330",
     "latitud": "38.246758",
     "longitud": "-0.808804",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012931"
    }
   },
@@ -11628,14 +11628,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Ramón Ortega",
+    "nombre": "Centre Públic Epa Ramón Ortega",
     "direccion": "Avinguda Ramón Ortega, 3",
     "poblacion": "Dénia",
     "municipio": "Dénia",
     "codigo_postal": "03700",
     "latitud": "38.837117",
     "longitud": "0.10201",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012943"
    }
   },
@@ -11649,14 +11649,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA el Manantial",
+    "nombre": "Centre Públic Epa el Manantial",
     "direccion": "Carrer Pedro Moreno Sastre, 36",
     "poblacion": "Elx",
     "municipio": "Elx",
     "codigo_postal": "03205",
     "latitud": "38.270044",
     "longitud": "-0.710067",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012955"
    }
   },
@@ -11670,14 +11670,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA la Llotja",
+    "nombre": "Centre Públic Epa la Llotja",
     "direccion": "Plaça de la Llotja, 2",
     "poblacion": "Elx",
     "municipio": "Elx",
     "codigo_postal": "03202",
     "latitud": "38.270204",
     "longitud": "-0.686326",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012967"
    }
   },
@@ -11691,14 +11691,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Joan Lluís Vives",
+    "nombre": "Centre Públic Epa Joan Lluís Vives",
     "direccion": "Carrer Maestro Chapí, 1",
     "poblacion": "Ibi",
     "municipio": "Ibi",
     "codigo_postal": "03440",
     "latitud": "38.626007",
     "longitud": "-0.579996",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012979"
    }
   },
@@ -11712,14 +11712,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA l'Illa dels Garroferets",
+    "nombre": "Centre Públic Epa l'Illa dels Garroferets",
     "direccion": "Passeig Mestre Joaquín Pellín, 2",
     "poblacion": "Novelda",
     "municipio": "Novelda",
     "codigo_postal": "03660",
     "latitud": "38.388402",
     "longitud": "-0.772678",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012980"
    }
   },
@@ -11733,14 +11733,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA",
+    "nombre": "Centro Público Epa",
     "direccion": "Carrer Oriolanos Ausentes, 18",
     "poblacion": "Orihuela",
     "municipio": "Orihuela",
     "codigo_postal": "03300",
     "latitud": "38.076174",
     "longitud": "-0.950029",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03012992"
    }
   },
@@ -11754,14 +11754,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Carles Salvador",
+    "nombre": "Centre Públic Epa Carles Salvador",
     "direccion": "Carrer Leopoldo Pardines, 1",
     "poblacion": "Petrer",
     "municipio": "Petrer",
     "codigo_postal": "03610",
     "latitud": "38.482637",
     "longitud": "-0.771832",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03013005"
    }
   },
@@ -11775,14 +11775,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Sant Vicent Ferrer",
+    "nombre": "Centre Públic Epa Sant Vicent Ferrer",
     "direccion": "Carrer Pérez Galdós, 34",
     "poblacion": "Sant Vicent del Raspeig",
     "municipio": "Sant Vicent del Raspeig",
     "codigo_postal": "03690",
     "latitud": "38.396854",
     "longitud": "-0.527592",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03013017"
    }
   },
@@ -11796,14 +11796,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Bernat de Sarrià",
+    "nombre": "Centre Públic Epa Bernat de Sarrià",
     "direccion": "Partida Torreta 43 (Apt. 305)",
     "poblacion": "La Vila Joiosa",
     "municipio": "La Vila Joiosa",
     "codigo_postal": "03570",
     "latitud": "38.514624",
     "longitud": "-0.231265",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03013029"
    }
   },
@@ -11817,14 +11817,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Arco Iris",
+    "nombre": "Centro Público Epa Arco Iris",
     "direccion": "Carrer Clara Campoamor, 30",
     "poblacion": "Villena",
     "municipio": "Villena",
     "codigo_postal": "03400",
     "latitud": "38.626267",
     "longitud": "-0.859972",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03013030"
    }
   },
@@ -14197,7 +14197,7 @@
     "codigo_postal": "03725",
     "latitud": "38.726945",
     "longitud": "0.10481",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03014666"
    }
   },
@@ -14239,7 +14239,7 @@
     "codigo_postal": "03201",
     "latitud": "38.266422",
     "longitud": "-0.707686",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03014711"
    }
   },
@@ -14512,7 +14512,7 @@
     "codigo_postal": "03700",
     "latitud": "38.838003",
     "longitud": "0.10098",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03014903"
    }
   },
@@ -15205,7 +15205,7 @@
     "codigo_postal": "03007",
     "latitud": "38.342102",
     "longitud": "-0.50064",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03015294"
    }
   },
@@ -15471,14 +15471,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Pla de la Vallonga",
+    "nombre": "Centre Públic Epa Pla de la Vallonga",
     "direccion": "Carretera Madrid-Alacant, S/N",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03113",
     "latitud": "38.349074",
     "longitud": "-0.561821",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03015488"
    }
   },
@@ -15492,14 +15492,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA",
+    "nombre": "Centro Público Epa",
     "direccion": "Carrer Eugenio Segarra Torregrosa, 1",
     "poblacion": "Torrevieja",
     "municipio": "Torrevieja",
     "codigo_postal": "03183",
     "latitud": "37.997224",
     "longitud": "-0.677065",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03015491"
    }
   },
@@ -15513,14 +15513,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA",
+    "nombre": "Centre Públic Epa",
     "direccion": "Carrer Ramon Llidó, S/N",
     "poblacion": "Xàbia",
     "municipio": "Xàbia",
     "codigo_postal": "03730",
     "latitud": "38.786171",
     "longitud": "0.162515",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03015506"
    }
   },
@@ -16549,7 +16549,7 @@
     "codigo_postal": "03502",
     "latitud": "38.542627",
     "longitud": "-0.133247",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03016122"
    }
   },
@@ -16738,7 +16738,7 @@
     "codigo_postal": "03007",
     "latitud": "38.341252",
     "longitud": "-0.51341",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03016316"
    }
   },
@@ -17277,14 +17277,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Vega Baja",
+    "nombre": "Centre Epa Municipal Vega Baja",
     "direccion": "Carrer Calvario, 51",
     "poblacion": "Albatera",
     "municipio": "Albatera",
     "codigo_postal": "03340",
     "latitud": "38.182901",
     "longitud": "-0.875076",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016705"
    }
   },
@@ -17298,14 +17298,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Alfonso Iniesta",
+    "nombre": "Centre Epa Municipal Alfonso Iniesta",
     "direccion": "Carrer del Llavador, 1",
     "poblacion": "Banyeres de Mariola",
     "municipio": "Banyeres de Mariola",
     "codigo_postal": "03450",
     "latitud": "38.721031",
     "longitud": "-0.656074",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016729"
    }
   },
@@ -17319,14 +17319,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Bigastro",
+    "nombre": "Centro Epa Municipal de Bigastro",
     "direccion": "Carrer la Paz, 64",
     "poblacion": "Bigastro",
     "municipio": "Bigastro",
     "codigo_postal": "03380",
     "latitud": "38.064176",
     "longitud": "-0.905771",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016742"
    }
   },
@@ -17340,14 +17340,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Centre Nou",
+    "nombre": "Centre Epa Municipal Centre Nou",
     "direccion": "Carrer Sellesos, 4",
     "poblacion": "Callosa d'En Sarrià",
     "municipio": "Callosa d'En Sarrià",
     "codigo_postal": "03510",
     "latitud": "38.652028",
     "longitud": "-0.122159",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016754"
    }
   },
@@ -17361,14 +17361,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Cox",
+    "nombre": "Centro Epa Municipal de Cox",
     "direccion": "Carrer Doctor Fleming, 3",
     "poblacion": "Cox",
     "municipio": "Cox",
     "codigo_postal": "03350",
     "latitud": "38.141839",
     "longitud": "-0.887007",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016766"
    }
   },
@@ -17382,14 +17382,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal del Campello",
+    "nombre": "Centre Epa Municipal del Campello",
     "direccion": "Carrer Padre Manjón, 5",
     "poblacion": "El Campello",
     "municipio": "El Campello",
     "codigo_postal": "03560",
     "latitud": "38.428788",
     "longitud": "-0.396704",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016778"
    }
   },
@@ -17403,14 +17403,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Gata",
+    "nombre": "Centre Epa Municipal Gata",
     "direccion": "Carrer Grup Escolar, 32",
     "poblacion": "Gata de Gorgos",
     "municipio": "Gata de Gorgos",
     "codigo_postal": "03740",
     "latitud": "38.771101",
     "longitud": "0.084111",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016781"
    }
   },
@@ -17424,14 +17424,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de los Montesinos",
+    "nombre": "Centro Epa Municipal de los Montesinos",
     "direccion": "Carrer Maestro Fidel Gómez, 1",
     "poblacion": "Los Montesinos",
     "municipio": "Los Montesinos",
     "codigo_postal": "03187",
     "latitud": "38.029383",
     "longitud": "-0.742741",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016791"
    }
   },
@@ -17445,14 +17445,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal els Pins",
+    "nombre": "Centre Epa Municipal els Pins",
     "direccion": "Carrer Menéndez Pidal, 2",
     "poblacion": "Ondara",
     "municipio": "Ondara",
     "codigo_postal": "03760",
     "latitud": "38.825433",
     "longitud": "0.017488",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016808"
    }
   },
@@ -17466,14 +17466,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Pedreguer",
+    "nombre": "Centre Epa Municipal de Pedreguer",
     "direccion": "Avinguda Jaume I, 31",
     "poblacion": "Pedreguer",
     "municipio": "Pedreguer",
     "codigo_postal": "03750",
     "latitud": "38.796164",
     "longitud": "0.034064",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016821"
    }
   },
@@ -17487,14 +17487,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Enrique Tierno Galván",
+    "nombre": "Centre Epa Municipal Enrique Tierno Galván",
     "direccion": "Passeig de la Constitución, 66",
     "poblacion": "El Pinós",
     "municipio": "El Pinós",
     "codigo_postal": "03650",
     "latitud": "38.402977",
     "longitud": "-1.040135",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016833"
    }
   },
@@ -17508,14 +17508,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Rafal",
+    "nombre": "Centro Epa Municipal de Rafal",
     "direccion": "Carrer Félix Rodríguez de la Fuente, 2",
     "poblacion": "Rafal",
     "municipio": "Rafal",
     "codigo_postal": "03369",
     "latitud": "38.103313",
     "longitud": "-0.84884",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016845"
    }
   },
@@ -17529,14 +17529,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Rojales",
+    "nombre": "Centro Epa Municipal de Rojales",
     "direccion": "Carrer Antonio Andrés el Canario, S/N",
     "poblacion": "Rojales",
     "municipio": "Rojales",
     "codigo_postal": "03170",
     "latitud": "38.087638",
     "longitud": "-0.724933",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016857"
    }
   },
@@ -17550,14 +17550,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de San Fulgencio",
+    "nombre": "Centro Epa Municipal de San Fulgencio",
     "direccion": "Carrer Lo Platero, 3",
     "poblacion": "San Fulgencio",
     "municipio": "San Fulgencio",
     "codigo_postal": "03177",
     "latitud": "38.117031",
     "longitud": "-0.717298",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016869"
    }
   },
@@ -17571,14 +17571,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Xixona",
+    "nombre": "Centre Epa Municipal de Xixona",
     "direccion": "Carrer Mare de Déu de l'Orito, 62",
     "poblacion": "Xixona",
     "municipio": "Xixona",
     "codigo_postal": "03100",
     "latitud": "38.542065",
     "longitud": "-0.50683",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016882"
    }
   },
@@ -17634,14 +17634,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Agost",
+    "nombre": "Centre Epa Municipal d'Agost",
     "direccion": "Avinguda de Xixona, 2",
     "poblacion": "Agost",
     "municipio": "Agost",
     "codigo_postal": "03698",
     "latitud": "38.436258",
     "longitud": "-0.637955",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016912"
    }
   },
@@ -17655,14 +17655,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Dolores",
+    "nombre": "Centro Epa Municipal de Dolores",
     "direccion": "Carrer Juan Pablo II, 2",
     "poblacion": "Dolores",
     "municipio": "Dolores",
     "codigo_postal": "03150",
     "latitud": "38.135253",
     "longitud": "-0.76795",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016936"
    }
   },
@@ -17676,14 +17676,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Pérez Ramos",
+    "nombre": "Centre Epa Municipal Pérez Ramos",
     "direccion": "Carrer Carolina Sala, S/N",
     "poblacion": "Pego",
     "municipio": "Pego",
     "codigo_postal": "03780",
     "latitud": "38.842511",
     "longitud": "-0.122527",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016951"
    }
   },
@@ -17718,14 +17718,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Pilar de la Horadada",
+    "nombre": "Centro Epa Municipal de Pilar de la Horadada",
     "direccion": "Carrer Belmez, 32",
     "poblacion": "Pilar de la Horadada",
     "municipio": "Pilar de la Horadada",
     "codigo_postal": "03190",
     "latitud": "37.858316",
     "longitud": "-0.785044",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03016973"
    }
   },
@@ -17823,14 +17823,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Alacant",
+    "nombre": "Centre Epa Municipal d'Alacant",
     "direccion": "Carrer Padre Mariana, 19",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03004",
     "latitud": "38.351206",
     "longitud": "-0.486888",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017035"
    }
   },
@@ -17844,14 +17844,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Biar",
+    "nombre": "Centre Epa Municipal de Biar",
     "direccion": "Plaça del Convento, S/N",
     "poblacion": "Biar",
     "municipio": "Biar",
     "codigo_postal": "03410",
     "latitud": "38.628622",
     "longitud": "-0.764333",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017047"
    }
   },
@@ -17865,14 +17865,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal Rafael Altamira",
+    "nombre": "Centro Epa Municipal Rafael Altamira",
     "direccion": "Carrer Luis Estañ Alfosea, S/N",
     "poblacion": "Callosa de Segura",
     "municipio": "Callosa de Segura",
     "codigo_postal": "03360",
     "latitud": "38.127645",
     "longitud": "-0.876449",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017059"
    }
   },
@@ -17886,14 +17886,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Rico Sapena",
+    "nombre": "Centre Epa Municipal Rico Sapena",
     "direccion": "Carrer Doctor Fleming, 52",
     "poblacion": "Castalla",
     "municipio": "Castalla",
     "codigo_postal": "03420",
     "latitud": "38.591307",
     "longitud": "-0.670617",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017060"
    }
   },
@@ -17907,14 +17907,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Monforte del Cid",
+    "nombre": "Centro Epa Municipal de Monforte del Cid",
     "direccion": "Avinguda Miguel Candela Alberola, S/N",
     "poblacion": "Monforte del Cid",
     "municipio": "Monforte del Cid",
     "codigo_postal": "03670",
     "latitud": "38.38297",
     "longitud": "-0.727919",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017072"
    }
   },
@@ -17928,14 +17928,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Freire",
+    "nombre": "Centre Epa Municipal Freire",
     "direccion": "Avinguda Emilio Castelar, S/N",
     "poblacion": "Monòver",
     "municipio": "Monòver",
     "codigo_postal": "03640",
     "latitud": "38.432304",
     "longitud": "-0.844644",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017084"
    }
   },
@@ -17949,14 +17949,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Mutxamel",
+    "nombre": "Centre Epa Municipal de Mutxamel",
     "direccion": "Carrer Tirant Lo Blanc, 11",
     "poblacion": "Mutxamel",
     "municipio": "Mutxamel",
     "codigo_postal": "03110",
     "latitud": "38.420789",
     "longitud": "-0.445746",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017096"
    }
   },
@@ -17970,14 +17970,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Segaria",
+    "nombre": "Centre Epa Municipal Segaria",
     "direccion": "Avinguda Juan Carlos I, S/N",
     "poblacion": "El Verger",
     "municipio": "El Verger",
     "codigo_postal": "03770",
     "latitud": "38.842833",
     "longitud": "0.015696",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017114"
    }
   },
@@ -18117,14 +18117,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal del Poble Nou de Benitatxell",
+    "nombre": "Centre Epa Municipal del Poble Nou de Benitatxell",
     "direccion": "Avinguda Alicante, 42",
     "poblacion": "El Poble Nou de Benitatxell",
     "municipio": "El Poble Nou de Benitatxell",
     "codigo_postal": "03726",
     "latitud": "38.730757",
     "longitud": "0.140042",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017205"
    }
   },
@@ -18348,14 +18348,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA la Atalaya",
+    "nombre": "Centro Público Epa la Atalaya",
     "direccion": "Carretera Carretera N.330, Km. 66",
     "poblacion": "Villena",
     "municipio": "Villena",
     "codigo_postal": "03400",
     "latitud": "38.716624",
     "longitud": "-0.924611",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017497"
    }
   },
@@ -18502,7 +18502,7 @@
     "codigo_postal": "03201",
     "latitud": "38.26298",
     "longitud": "-0.707128",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03017576"
    }
   },
@@ -18516,14 +18516,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Teulada",
+    "nombre": "Centre Epa Municipal Teulada",
     "direccion": "Carrer Joventut, 14",
     "poblacion": "Teulada",
     "municipio": "Teulada",
     "codigo_postal": "03725",
     "latitud": "38.72815",
     "longitud": "0.109198",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017588"
    }
   },
@@ -18663,14 +18663,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal La Nucia",
+    "nombre": "Centre Epa Municipal La Nucia",
     "direccion": "Carrer Nou, 36",
     "poblacion": "La Nucia",
     "municipio": "La Nucia",
     "codigo_postal": "03530",
     "latitud": "38.617608",
     "longitud": "-0.124637",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017667"
    }
   },
@@ -18705,14 +18705,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Calp",
+    "nombre": "Centre Epa Municipal Calp",
     "direccion": "Avinguda Mas Nou, 1",
     "poblacion": "Calp",
     "municipio": "Calp",
     "codigo_postal": "03710",
     "latitud": "38.642953",
     "longitud": "0.044117",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017722"
    }
   },
@@ -18726,14 +18726,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Benissa",
+    "nombre": "Centre Epa Municipal Benissa",
     "direccion": "Carrer Ausiàs March, S/N",
     "poblacion": "Benissa",
     "municipio": "Benissa",
     "codigo_postal": "03720",
     "latitud": "38.716615",
     "longitud": "0.054739",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017758"
    }
   },
@@ -18747,14 +18747,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Algar",
+    "nombre": "Centre Epa Municipal Algar",
     "direccion": "Camí de l'Institut, S/N",
     "poblacion": "Altea",
     "municipio": "Altea",
     "codigo_postal": "03590",
     "latitud": "38.604769",
     "longitud": "-0.046642",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017783"
    }
   },
@@ -18768,14 +18768,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Guardamar del Segura",
+    "nombre": "Centre Epa Municipal Guardamar del Segura",
     "direccion": "Carrer Molivent, 2",
     "poblacion": "Guardamar del Segura",
     "municipio": "Guardamar del Segura",
     "codigo_postal": "03140",
     "latitud": "38.087634",
     "longitud": "-0.655956",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03017795"
    }
   },
@@ -19461,14 +19461,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal Benejúzar",
+    "nombre": "Centro Epa Municipal Benejúzar",
     "direccion": "Carrer Comandante Bernabé(Inst.Ceip A.Sequeros), 43",
     "poblacion": "Benejúzar",
     "municipio": "Benejúzar",
     "codigo_postal": "03390",
     "latitud": "38.075232",
     "longitud": "-0.835847",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03018374"
    }
   },
@@ -19867,7 +19867,7 @@
     "codigo_postal": "03600",
     "latitud": "38.481578",
     "longitud": "-0.787003",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03018805"
    }
   },
@@ -20154,14 +20154,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Docent Privat FPA Cruz Roja Española",
+    "nombre": "Centre Privat Epa Cruz Roja Española",
     "direccion": "Glorieta de la Solidaridad, 1",
     "poblacion": "Alacant",
     "municipio": "Alacant",
     "codigo_postal": "03005",
     "latitud": "38.354563",
     "longitud": "-0.507629",
-    "tipo_centro": "Centro Docente Privado de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Privado de Educación de Personas Adultas",
     "codigo": "03019135"
    }
   },
@@ -20539,7 +20539,7 @@
     "codigo_postal": "03008",
     "latitud": "38.302562",
     "longitud": "-0.532922",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03019500"
    }
   },
@@ -20553,14 +20553,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Sant Joan d'Alacant",
+    "nombre": "Centre Epa Municipal de Sant Joan d'Alacant",
     "direccion": "Avinguda Comtat de Fabraquer (Instal.Ies Lloixa), 1",
     "poblacion": "Sant Joan d'Alacant",
     "municipio": "Sant Joan d'Alacant",
     "codigo_postal": "03550",
     "latitud": "38.392834",
     "longitud": "-0.440891",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "03019512"
    }
   },
@@ -21064,7 +21064,7 @@
     "codigo_postal": "03005",
     "latitud": "38.346591",
     "longitud": "-0.49559",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03019871"
    }
   },
@@ -22093,7 +22093,7 @@
     "codigo_postal": "03008",
     "latitud": "38.337718",
     "longitud": "-0.516617",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03020642"
    }
   },
@@ -23122,7 +23122,7 @@
     "codigo_postal": "03008",
     "latitud": "38.338813",
     "longitud": "-0.515546",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03021403"
    }
   },
@@ -23563,7 +23563,7 @@
     "codigo_postal": "03009",
     "latitud": "38.372833",
     "longitud": "-0.501294",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03021725"
    }
   },
@@ -23710,7 +23710,7 @@
     "codigo_postal": "03206",
     "latitud": "38.280329",
     "longitud": "-0.71292",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "03021889"
    }
   },
@@ -25222,7 +25222,7 @@
     "codigo_postal": "12004",
     "latitud": "39.988399",
     "longitud": "-0.043489",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12000959"
    }
   },
@@ -25411,7 +25411,7 @@
     "codigo_postal": "12004",
     "latitud": "39.990018",
     "longitud": "-0.044063",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12001265"
    }
   },
@@ -27364,7 +27364,7 @@
     "codigo_postal": "12002",
     "latitud": "39.984774",
     "longitud": "-0.042154",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12003501"
    }
   },
@@ -27504,14 +27504,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Josep Pasqual i Tirado",
+    "nombre": "Centre Públic Epa Josep Pasqual i Tirado",
     "direccion": "Carrer Germans Bou, 26",
     "poblacion": "Castelló de la Plana",
     "municipio": "Castelló de la Plana",
     "codigo_postal": "12003",
     "latitud": "39.982809",
     "longitud": "-0.031275",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12003641"
    }
   },
@@ -27525,14 +27525,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Antiga Panderola",
+    "nombre": "Centre Públic Epa Antiga Panderola",
     "direccion": "Carrer Solades, 25-2ª",
     "poblacion": "Vila-Real",
     "municipio": "Vila-Real",
     "codigo_postal": "12540",
     "latitud": "39.938435",
     "longitud": "-0.094915",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12003651"
    }
   },
@@ -27637,7 +27637,7 @@
     "codigo_postal": "12550",
     "latitud": "39.941664",
     "longitud": "-0.062042",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12003729"
    }
   },
@@ -27658,7 +27658,7 @@
     "codigo_postal": "12002",
     "latitud": "39.985513",
     "longitud": "-0.044664",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12003754"
    }
   },
@@ -27679,7 +27679,7 @@
     "codigo_postal": "12002",
     "latitud": "39.981295",
     "longitud": "-0.039638",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12003778"
    }
   },
@@ -28323,14 +28323,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Germà Colon",
+    "nombre": "Centre Públic Epa Germà Colon",
     "direccion": "Carrer Mestre Felip, 5",
     "poblacion": "Castelló de la Plana",
     "municipio": "Castelló de la Plana",
     "codigo_postal": "12005",
     "latitud": "39.976557",
     "longitud": "-0.043892",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004451"
    }
   },
@@ -28540,7 +28540,7 @@
     "codigo_postal": "12004",
     "latitud": "39.986486",
     "longitud": "-0.051504",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12004783"
    }
   },
@@ -28575,14 +28575,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Tirant Lo Blanch - Josep Miralles",
+    "nombre": "Centre Públic Epa Tirant Lo Blanch - Josep Miralles",
     "direccion": "Plaça de la Iglesia, 1",
     "poblacion": "L'Alcora",
     "municipio": "L'Alcora",
     "codigo_postal": "12110",
     "latitud": "40.075494",
     "longitud": "-0.212302",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004849"
    }
   },
@@ -28596,14 +28596,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Historiador Viciana",
+    "nombre": "Centre Públic Epa Historiador Viciana",
     "direccion": "Carrer Albert Einstein, S/N",
     "poblacion": "Borriana",
     "municipio": "Borriana",
     "codigo_postal": "12530",
     "latitud": "39.894954",
     "longitud": "-0.08873",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004850"
    }
   },
@@ -28617,14 +28617,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Alto Mijares",
+    "nombre": "Centro Público Epa Alto Mijares",
     "direccion": "Carretera Valencia, S/N",
     "poblacion": "Montanejos",
     "municipio": "Montanejos",
     "codigo_postal": "12448",
     "latitud": "40.066766",
     "longitud": "-0.52597",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004862"
    }
   },
@@ -28638,14 +28638,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA E.C.Els Ports",
+    "nombre": "Centre Públic Epa E.C.Els Ports",
     "direccion": "Plaça Escuelas Pías, 4",
     "poblacion": "Morella",
     "municipio": "Morella",
     "codigo_postal": "12300",
     "latitud": "40.619214",
     "longitud": "-0.099435",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004874"
    }
   },
@@ -28659,14 +28659,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA l'Aladern",
+    "nombre": "Centre Públic Epa l'Aladern",
     "direccion": "Plaça Sant Cristòfol, 21",
     "poblacion": "Onda",
     "municipio": "Onda",
     "codigo_postal": "12200",
     "latitud": "39.961781",
     "longitud": "-0.261351",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004886"
    }
   },
@@ -28680,14 +28680,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA E.C.De l'Alt Palància",
+    "nombre": "Centro Público Epa E.C.De l'Alt Palància",
     "direccion": "Carrer Bonifacio Ferrer, 2",
     "poblacion": "Segorbe",
     "municipio": "Segorbe",
     "codigo_postal": "12400",
     "latitud": "39.850682",
     "longitud": "-0.490907",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004898"
    }
   },
@@ -28701,14 +28701,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Jordi de Sant Jordi",
+    "nombre": "Centre Públic Epa Jordi de Sant Jordi",
     "direccion": "Carrer Ángela Portalés Romero, S/N",
     "poblacion": "La Vall d'Uixó",
     "municipio": "La Vall d'Uixó",
     "codigo_postal": "12600",
     "latitud": "39.820223",
     "longitud": "-0.238812",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004904"
    }
   },
@@ -28722,14 +28722,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Llibertat",
+    "nombre": "Centre Públic Epa Llibertat",
     "direccion": "Passeig Marítim, S/N",
     "poblacion": "Vinaròs",
     "municipio": "Vinaròs",
     "codigo_postal": "12500",
     "latitud": "40.469307",
     "longitud": "0.477594",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12004916"
    }
   },
@@ -29275,7 +29275,7 @@
     "codigo_postal": "12002",
     "latitud": "39.985974",
     "longitud": "-0.043924",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12005431"
    }
   },
@@ -30087,14 +30087,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Victoria Kent",
+    "nombre": "Centre Públic Epa Victoria Kent",
     "direccion": "Carretera Alcora, Km. 10",
     "poblacion": "Castelló de la Plana",
     "municipio": "Castelló de la Plana",
     "codigo_postal": "12006",
     "latitud": "39.999183",
     "longitud": "-0.097075",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12005881"
    }
   },
@@ -30108,14 +30108,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Marqués de Benicarló",
+    "nombre": "Centre Públic Epa Marqués de Benicarló",
     "direccion": "Carrer Sants Màrtirs, 25",
     "poblacion": "Benicarló",
     "municipio": "Benicarló",
     "codigo_postal": "12580",
     "latitud": "40.421313",
     "longitud": "0.424194",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12005891"
    }
   },
@@ -30843,14 +30843,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Alcalà de Xivert",
+    "nombre": "Centre Epa Municipal d'Alcalà de Xivert",
     "direccion": "Carrer Francisco Sospedra, 2",
     "poblacion": "Alcalà de Xivert",
     "municipio": "Alcalà de Xivert",
     "codigo_postal": "12570",
     "latitud": "40.302709",
     "longitud": "0.222941",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006457"
    }
   },
@@ -30864,14 +30864,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Benicàssim",
+    "nombre": "Centre Epa Municipal de Benicàssim",
     "direccion": "Carrer Metge Segarra, 17",
     "poblacion": "Benicàssim",
     "municipio": "Benicàssim",
     "codigo_postal": "12560",
     "latitud": "40.055976",
     "longitud": "0.064046",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006470"
    }
   },
@@ -30885,14 +30885,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Nules",
+    "nombre": "Centre Epa Municipal de Nules",
     "direccion": "Carrer San Vicente ( IES Gilabert de Centelles), 78",
     "poblacion": "Nules",
     "municipio": "Nules",
     "codigo_postal": "12520",
     "latitud": "39.853978",
     "longitud": "-0.153487",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006482"
    }
   },
@@ -30906,14 +30906,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Soneja",
+    "nombre": "Centro Epa Municipal de Soneja",
     "direccion": "Carrer Mayor, 70",
     "poblacion": "Soneja",
     "municipio": "Soneja",
     "codigo_postal": "12480",
     "latitud": "39.815076",
     "longitud": "-0.430932",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006494"
    }
   },
@@ -30927,14 +30927,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Vilafamés",
+    "nombre": "Centre Epa Municipal de Vilafamés",
     "direccion": "Avinguda Barceló, 8",
     "poblacion": "Vilafamés",
     "municipio": "Vilafamés",
     "codigo_postal": "12192",
     "latitud": "40.113075",
     "longitud": "-0.053046",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006500"
    }
   },
@@ -30969,14 +30969,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Manuel Vidal i Salvador",
+    "nombre": "Centre Epa Municipal Manuel Vidal i Salvador",
     "direccion": "Carrer Sitjar, 17",
     "poblacion": "Torreblanca",
     "municipio": "Torreblanca",
     "codigo_postal": "12596",
     "latitud": "40.219814",
     "longitud": "0.196316",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006548"
    }
   },
@@ -31032,14 +31032,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Castellnovo",
+    "nombre": "Centro Epa Municipal de Castellnovo",
     "direccion": "Carrer Secano, S/N",
     "poblacion": "Castellnovo",
     "municipio": "Castellnovo",
     "codigo_postal": "12413",
     "latitud": "39.861889",
     "longitud": "-0.45948",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006603"
    }
   },
@@ -31116,14 +31116,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Caudiel",
+    "nombre": "Centro Epa Municipal de Caudiel",
     "direccion": "Carrer Soledad, 1",
     "poblacion": "Caudiel",
     "municipio": "Caudiel",
     "codigo_postal": "12440",
     "latitud": "39.947775",
     "longitud": "-0.569798",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006664"
    }
   },
@@ -31137,14 +31137,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Peñíscola",
+    "nombre": "Centre Epa Municipal de Peñíscola",
     "direccion": "Carrer Juan José Fulladosa, 29",
     "poblacion": "Peníscola",
     "municipio": "Peníscola",
     "codigo_postal": "12598",
     "latitud": "40.357835",
     "longitud": "0.406902",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006676"
    }
   },
@@ -31158,14 +31158,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Sant Mateu",
+    "nombre": "Centre Epa Municipal de Sant Mateu",
     "direccion": "Avinguda Nuestra Señora de los Ángeles, 19",
     "poblacion": "Sant Mateu",
     "municipio": "Sant Mateu",
     "codigo_postal": "12170",
     "latitud": "40.464042",
     "longitud": "0.1825",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12006688"
    }
   },
@@ -31312,7 +31312,7 @@
     "codigo_postal": "12003",
     "latitud": "39.988983",
     "longitud": "-0.031795",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12006792"
    }
   },
@@ -31368,14 +31368,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Betxí",
+    "nombre": "Centre Epa Municipal Betxí",
     "direccion": "Avinguda Sant Francesc, 2",
     "poblacion": "Betxí",
     "municipio": "Betxí",
     "codigo_postal": "12549",
     "latitud": "39.930178",
     "longitud": "-0.198816",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12007000"
    }
   },
@@ -31389,14 +31389,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Paulo Freire",
+    "nombre": "Centre Epa Municipal Paulo Freire",
     "direccion": "Carrer Major, 103",
     "poblacion": "Almenara",
     "municipio": "Almenara",
     "codigo_postal": "12590",
     "latitud": "39.753308",
     "longitud": "-0.219676",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12007012"
    }
   },
@@ -31788,14 +31788,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA el Pla del Puig",
+    "nombre": "Centre Públic Epa el Pla del Puig",
     "direccion": "Carretera Cv-129, Km. 15",
     "poblacion": "Albocàsser",
     "municipio": "Albocàsser",
     "codigo_postal": "12140",
     "latitud": "40.36578",
     "longitud": "0.003691",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12007309"
    }
   },
@@ -31858,7 +31858,7 @@
     "codigo_postal": "12560",
     "latitud": "40.052293",
     "longitud": "0.057644",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12007361"
    }
   },
@@ -32019,14 +32019,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Docent Privat FPA Audiogil Adultos",
+    "nombre": "Centre Privat Epa Audiogil Adultos",
     "direccion": "Carrer San Blas, 100",
     "poblacion": "Castelló de la Plana",
     "municipio": "Castelló de la Plana",
     "codigo_postal": "12002",
     "latitud": "39.98544",
     "longitud": "-0.044171",
-    "tipo_centro": "Centro Docente Privado de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Privado de Educación de Personas Adultas",
     "codigo": "12007474"
    }
   },
@@ -32187,7 +32187,7 @@
     ]
    },
    "properties": {
-    "nombre": "EI 1er Cicle Municipal Sant Mateu",
+    "nombre": "EI 1er Cicle Municipal l'Olivera",
     "direccion": "Carrer Guillem Sorolla, 1",
     "poblacion": "Sant Mateu",
     "municipio": "Sant Mateu",
@@ -32446,7 +32446,7 @@
     "codigo_postal": "12520",
     "latitud": "39.853775",
     "longitud": "-0.154849",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12007796"
    }
   },
@@ -32719,7 +32719,7 @@
     "codigo_postal": "12006",
     "latitud": "39.978181",
     "longitud": "-0.07489",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12007942"
    }
   },
@@ -32992,7 +32992,7 @@
     "codigo_postal": "12006",
     "latitud": "39.982062",
     "longitud": "-0.060849",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12008120"
    }
   },
@@ -33132,14 +33132,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Orpesa",
+    "nombre": "Centre Epa Municipal Orpesa",
     "direccion": "Carrer Vte. Blasco Ibáñez (Ies Torre del Rei), 14",
     "poblacion": "Orpesa",
     "municipio": "Orpesa",
     "codigo_postal": "12594",
     "latitud": "40.089974",
     "longitud": "0.134314",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "12008247"
    }
   },
@@ -33559,7 +33559,7 @@
     "codigo_postal": "12006",
     "latitud": "39.989663",
     "longitud": "-0.050259",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "12008545"
    }
   },
@@ -35491,7 +35491,7 @@
     "codigo_postal": "46722",
     "latitud": "38.932238",
     "longitud": "-0.188482",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46001795"
    }
   },
@@ -36772,7 +36772,7 @@
     "codigo_postal": "46930",
     "latitud": "39.482829",
     "longitud": "-0.44044",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46003172"
    }
   },
@@ -42190,7 +42190,7 @@
     "codigo_postal": "46760",
     "latitud": "39.076559",
     "longitud": "-0.262846",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46008352"
    }
   },
@@ -43156,7 +43156,7 @@
     "codigo_postal": "46006",
     "latitud": "39.462803",
     "longitud": "-0.372461",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46009848"
    }
   },
@@ -45151,7 +45151,7 @@
     "codigo_postal": "46008",
     "latitud": "39.471997",
     "longitud": "-0.384704",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46012884"
    }
   },
@@ -45172,7 +45172,7 @@
     "codigo_postal": "46003",
     "latitud": "39.478131",
     "longitud": "-0.373052",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46012896"
    }
   },
@@ -45823,7 +45823,7 @@
     "codigo_postal": "46003",
     "latitud": "39.476817",
     "longitud": "-0.383041",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46013669"
    }
   },
@@ -46222,7 +46222,7 @@
     "codigo_postal": "46007",
     "latitud": "39.461818",
     "longitud": "-0.38155",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46014251"
    }
   },
@@ -46915,7 +46915,7 @@
     "codigo_postal": "46010",
     "latitud": "39.477622",
     "longitud": "-0.356183",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46015435"
    }
   },
@@ -47524,7 +47524,7 @@
     "codigo_postal": "46008",
     "latitud": "39.471421",
     "longitud": "-0.38487",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46015991"
    }
   },
@@ -48784,7 +48784,7 @@
     "codigo_postal": "46440",
     "latitud": "39.323173",
     "longitud": "-0.415255",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46017331"
    }
   },
@@ -48805,7 +48805,7 @@
     "codigo_postal": "46470",
     "latitud": "39.402551",
     "longitud": "-0.412234",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46017365"
    }
   },
@@ -49239,14 +49239,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA",
+    "nombre": "Centre Públic Epa",
     "direccion": "Carrer San Pedro, 11",
     "poblacion": "Mislata",
     "municipio": "Mislata",
     "codigo_postal": "46920",
     "latitud": "39.474786",
     "longitud": "-0.414645",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46017651"
    }
   },
@@ -49260,14 +49260,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA",
+    "nombre": "Centre Públic Epa",
     "direccion": "Plaça San Pascual, 20",
     "poblacion": "Torrent",
     "municipio": "Torrent",
     "codigo_postal": "46900",
     "latitud": "39.434803",
     "longitud": "-0.464595",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46017663"
    }
   },
@@ -50716,7 +50716,7 @@
     "codigo_postal": "46113",
     "latitud": "39.54551",
     "longitud": "-0.396152",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46019143"
    }
   },
@@ -50730,14 +50730,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Jaime I",
+    "nombre": "Centro Público Epa Jaime I",
     "direccion": "Carrer Solano, 1",
     "poblacion": "Ademuz",
     "municipio": "Ademuz",
     "codigo_postal": "46140",
     "latitud": "40.060148",
     "longitud": "-1.285779",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019155"
    }
   },
@@ -50751,14 +50751,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Enric Valor",
+    "nombre": "Centre Públic Epa Enric Valor",
     "direccion": "Carrer Padre Guillem (Castillo Palacio Alaquàs), 2",
     "poblacion": "Alaquàs",
     "municipio": "Alaquàs",
     "codigo_postal": "46970",
     "latitud": "39.45785",
     "longitud": "-0.456501",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019167"
    }
   },
@@ -50772,14 +50772,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Enric Valor",
+    "nombre": "Centre Públic Epa Enric Valor",
     "direccion": "Carrer Verge del Lluch, 2",
     "poblacion": "Alzira",
     "municipio": "Alzira",
     "codigo_postal": "46600",
     "latitud": "39.152937",
     "longitud": "-0.429893",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019179"
    }
   },
@@ -50793,14 +50793,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Clara Campoamor",
+    "nombre": "Centre Públic Epa Clara Campoamor",
     "direccion": "Carrer San Francisco, 52",
     "poblacion": "Aldaia",
     "municipio": "Aldaia",
     "codigo_postal": "46960",
     "latitud": "39.462364",
     "longitud": "-0.463432",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019180"
    }
   },
@@ -50814,14 +50814,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Jaume I",
+    "nombre": "Centre Públic Epa Jaume I",
     "direccion": "Carrer les Escoles, 5",
     "poblacion": "Algemesí",
     "municipio": "Algemesí",
     "codigo_postal": "46680",
     "latitud": "39.188261",
     "longitud": "-0.434057",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019192"
    }
   },
@@ -50835,14 +50835,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Valle de Ayora",
+    "nombre": "Centro Público Epa Valle de Ayora",
     "direccion": "Carrer San Francisco, 18",
     "poblacion": "Ayora",
     "municipio": "Ayora",
     "codigo_postal": "46620",
     "latitud": "39.061882",
     "longitud": "-1.056383",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019209"
    }
   },
@@ -50856,14 +50856,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Dolors Pedrós Company",
+    "nombre": "Centre Públic Epa Dolors Pedrós Company",
     "direccion": "Camí del Realengo, S/N",
     "poblacion": "Carcaixent",
     "municipio": "Carcaixent",
     "codigo_postal": "46740",
     "latitud": "39.12505",
     "longitud": "-0.436253",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019210"
    }
   },
@@ -50877,14 +50877,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Luis Vives",
+    "nombre": "Centre Públic Epa Luis Vives",
     "direccion": "Carrer Luis Vives, 46",
     "poblacion": "Quart de Poblet",
     "municipio": "Quart de Poblet",
     "codigo_postal": "46930",
     "latitud": "39.482466",
     "longitud": "-0.454139",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019222"
    }
   },
@@ -50898,14 +50898,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Enric Valor",
+    "nombre": "Centre Públic Epa Enric Valor",
     "direccion": "Carrer Art Major de la Seda, 30",
     "poblacion": "Xirivella",
     "municipio": "Xirivella",
     "codigo_postal": "46950",
     "latitud": "39.464017",
     "longitud": "-0.431274",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019234"
    }
   },
@@ -50919,14 +50919,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Escuela de Adultos",
+    "nombre": "Centro Público Epa Escuela de Adultos",
     "direccion": "Carrer Doctor Corachán, 31",
     "poblacion": "Chiva",
     "municipio": "Chiva",
     "codigo_postal": "46370",
     "latitud": "39.474001",
     "longitud": "-0.713618",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019246"
    }
   },
@@ -50940,14 +50940,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Simón Monerris",
+    "nombre": "Centro Público Epa Simón Monerris",
     "direccion": "Carrer San Jaime, 15",
     "poblacion": "Enguera",
     "municipio": "Enguera",
     "codigo_postal": "46810",
     "latitud": "38.976609",
     "longitud": "-0.687638",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019258"
    }
   },
@@ -50961,14 +50961,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Jaume I",
+    "nombre": "Centre Públic Epa Jaume I",
     "direccion": "Plaça Escoles Pies, 7",
     "poblacion": "Gandia",
     "municipio": "Gandia",
     "codigo_postal": "46701",
     "latitud": "38.96896",
     "longitud": "-0.181414",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019261"
    }
   },
@@ -50982,14 +50982,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA",
+    "nombre": "Centre Públic Epa",
     "direccion": "Carrer Manuel Tomás (Edif.Jacaranda), 2",
     "poblacion": "Godella",
     "municipio": "Godella",
     "codigo_postal": "46110",
     "latitud": "39.523475",
     "longitud": "-0.418693",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019271"
    }
   },
@@ -51003,14 +51003,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Francesc Bosch i Morata",
+    "nombre": "Centre Públic Epa Francesc Bosch i Morata",
     "direccion": "Carrer Sant Agustí, 7",
     "poblacion": "Xàtiva",
     "municipio": "Xàtiva",
     "codigo_postal": "46800",
     "latitud": "38.986688",
     "longitud": "-0.520964",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019283"
    }
   },
@@ -51024,14 +51024,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Alts del Mercat",
+    "nombre": "Centre Públic Epa Alts del Mercat",
     "direccion": "Carrer Alcalde Marcel·lí García, 4",
     "poblacion": "Llíria",
     "municipio": "Llíria",
     "codigo_postal": "46160",
     "latitud": "39.631982",
     "longitud": "-0.596383",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019295"
    }
   },
@@ -51045,14 +51045,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Menicil",
+    "nombre": "Centre Públic Epa Menicil",
     "direccion": "Carrer Santos Justo y Pastor, 70",
     "poblacion": "Manises",
     "municipio": "Manises",
     "codigo_postal": "46940",
     "latitud": "39.494611",
     "longitud": "-0.470535",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019301"
    }
   },
@@ -51066,14 +51066,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Serafí de Centelles",
+    "nombre": "Centre Públic Epa Serafí de Centelles",
     "direccion": "Passeig Jaume I, 6",
     "poblacion": "Oliva",
     "municipio": "Oliva",
     "codigo_postal": "46780",
     "latitud": "38.923802",
     "longitud": "-0.121686",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019313"
    }
   },
@@ -51087,14 +51087,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Sant Carles",
+    "nombre": "Centre Públic Epa Sant Carles",
     "direccion": "Carrer Mayans, 53",
     "poblacion": "Ontinyent",
     "municipio": "Ontinyent",
     "codigo_postal": "46870",
     "latitud": "38.82341",
     "longitud": "-0.60796",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019325"
    }
   },
@@ -51108,14 +51108,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA",
+    "nombre": "Centre Públic Epa",
     "direccion": "Grup de la Merced, S/N",
     "poblacion": "Paterna",
     "municipio": "Paterna",
     "codigo_postal": "46980",
     "latitud": "39.502077",
     "longitud": "-0.43759",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019337"
    }
   },
@@ -51129,14 +51129,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA",
+    "nombre": "Centre Públic Epa",
     "direccion": "Avinguda del Sud, 14",
     "poblacion": "Picassent",
     "municipio": "Picassent",
     "codigo_postal": "46220",
     "latitud": "39.359611",
     "longitud": "-0.464028",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019349"
    }
   },
@@ -51171,14 +51171,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA Antigua Escuela Zorita",
+    "nombre": "Centro Público Epa Antigua Escuela Zorita",
     "direccion": "Plaça de Juan Grandía, 2",
     "poblacion": "Requena",
     "municipio": "Requena",
     "codigo_postal": "46340",
     "latitud": "39.48831",
     "longitud": "-1.108041",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019362"
    }
   },
@@ -51192,14 +51192,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Miguel Hernández",
+    "nombre": "Centre Públic Epa Miguel Hernández",
     "direccion": "Carrer Dolores Ibarruri, S/N",
     "poblacion": "El Puerto",
     "municipio": "El Puerto",
     "codigo_postal": "46520",
     "latitud": "39.664499",
     "longitud": "-0.224388",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019374"
    }
   },
@@ -51213,14 +51213,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Miquel Rosanes",
+    "nombre": "Centre Públic Epa Miquel Rosanes",
     "direccion": "Carrer Mare de Déu, 2",
     "poblacion": "Sueca",
     "municipio": "Sueca",
     "codigo_postal": "46410",
     "latitud": "39.20226",
     "longitud": "-0.312377",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019386"
    }
   },
@@ -51234,14 +51234,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA la Serranía",
+    "nombre": "Centro Público Epa la Serranía",
     "direccion": "Avinguda Ramón Villanueva, 15",
     "poblacion": "Tuéjar",
     "municipio": "Tuéjar",
     "codigo_postal": "46177",
     "latitud": "39.766548",
     "longitud": "-1.041749",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019398"
    }
   },
@@ -51255,14 +51255,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Font de Sant Lluís",
+    "nombre": "Centre Públic Epa Font de Sant Lluís",
     "direccion": "Carrer Paco Pierra, 20",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46013",
     "latitud": "39.450021",
     "longitud": "-0.367473",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019404"
    }
   },
@@ -51276,14 +51276,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Malvarrosa",
+    "nombre": "Centre Públic Epa Malvarrosa",
     "direccion": "Plaça Cronista Fco. Momblanch, S/N",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46011",
     "latitud": "39.477388",
     "longitud": "-0.327692",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019416"
    }
   },
@@ -51297,14 +51297,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Centro Social del Grao",
+    "nombre": "Centre Públic Epa Centro Social del Grao",
     "direccion": "Carrer Jerónimo Monsoriu, 19",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46022",
     "latitud": "39.466125",
     "longitud": "-0.342454",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019428"
    }
   },
@@ -51318,14 +51318,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Escuela Popular Nazaret",
+    "nombre": "Centre Públic Epa Escuela Popular Nazaret",
     "direccion": "Carrer del Parque, 94",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46024",
     "latitud": "39.448282",
     "longitud": "-0.333399",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019431"
    }
   },
@@ -51339,14 +51339,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA l'Alguer",
+    "nombre": "Centre Públic Epa l'Alguer",
     "direccion": "Carrer José María Haro, 63",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46022",
     "latitud": "39.473115",
     "longitud": "-0.337535",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019441"
    }
   },
@@ -51360,14 +51360,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Reina Doña Germana",
+    "nombre": "Centre Públic Epa Reina Doña Germana",
     "direccion": "Carrer Esteban Dolz del Castellar, 2",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46019",
     "latitud": "39.494905",
     "longitud": "-0.366846",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019453"
    }
   },
@@ -51388,7 +51388,7 @@
     "codigo_postal": "46017",
     "latitud": "39.446517",
     "longitud": "-0.391399",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019465"
    }
   },
@@ -51402,14 +51402,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Serrano Morales",
+    "nombre": "Centre Públic Epa Serrano Morales",
     "direccion": "Carrer Alberique, 18",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46008",
     "latitud": "39.467988",
     "longitud": "-0.388534",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019477"
    }
   },
@@ -51423,14 +51423,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Parc de l'Oest",
+    "nombre": "Centre Públic Epa Parc de l'Oest",
     "direccion": "Carrer Sumacarcel, S/N",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46018",
     "latitud": "39.467021",
     "longitud": "-0.401891",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46019489"
    }
   },
@@ -52683,14 +52683,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Docent Privat FPA Casa de los Obreros S.Vte. Ferrer",
+    "nombre": "Centre Privat Epa Casa de los Obreros S.Vte. Ferrer",
     "direccion": "Carrer Cavallers (Casa de los Obreros), 31",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46001",
     "latitud": "39.47663",
     "longitud": "-0.378127",
-    "tipo_centro": "Centro Docente Privado de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Privado de Educación de Personas Adultas",
     "codigo": "46020522"
    }
   },
@@ -54181,7 +54181,7 @@
     "codigo_postal": "46021",
     "latitud": "39.469935",
     "longitud": "-0.349948",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46021356"
    }
   },
@@ -55777,7 +55777,7 @@
     "codigo_postal": "46010",
     "latitud": "39.482353",
     "longitud": "-0.370601",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46022427"
    }
   },
@@ -56638,7 +56638,7 @@
     "codigo_postal": "46007",
     "latitud": "39.462016",
     "longitud": "-0.380906",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46023055"
    }
   },
@@ -57037,7 +57037,7 @@
     "codigo_postal": "46005",
     "latitud": "39.463145",
     "longitud": "-0.365848",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46023377"
    }
   },
@@ -57331,7 +57331,7 @@
     "codigo_postal": "46007",
     "latitud": "39.460128",
     "longitud": "-0.387536",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46023626"
    }
   },
@@ -57954,14 +57954,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Presentación Sáez",
+    "nombre": "Centre Públic Epa Presentación Sáez",
     "direccion": "Carretera Nacional 340, Km. 225",
     "poblacion": "Picassent",
     "municipio": "Picassent",
     "codigo_postal": "46220",
     "latitud": "39.313582",
     "longitud": "-0.43396",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46023951"
    }
   },
@@ -58017,14 +58017,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro Público FPA el Villar",
+    "nombre": "Centro Público Epa el Villar",
     "direccion": "Carrer las Cruces, 46",
     "poblacion": "Villar del Arzobispo",
     "municipio": "Villar del Arzobispo",
     "codigo_postal": "46170",
     "latitud": "39.733182",
     "longitud": "-0.826102",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46024001"
    }
   },
@@ -59284,7 +59284,7 @@
     "codigo_postal": "46530",
     "latitud": "39.616384",
     "longitud": "-0.310428",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46024771"
    }
   },
@@ -59914,7 +59914,7 @@
     "codigo_postal": "46006",
     "latitud": "39.464178",
     "longitud": "-0.373321",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46025222"
    }
   },
@@ -59956,7 +59956,7 @@
     "codigo_postal": "46920",
     "latitud": "39.474351",
     "longitud": "-0.420031",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46025258"
    }
   },
@@ -60439,7 +60439,7 @@
     "codigo_postal": "46930",
     "latitud": "39.481968",
     "longitud": "-0.436234",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46025568"
    }
   },
@@ -60754,7 +60754,7 @@
     "codigo_postal": "46100",
     "latitud": "39.511565",
     "longitud": "-0.418366",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46025775"
    }
   },
@@ -60880,7 +60880,7 @@
     "codigo_postal": "46701",
     "latitud": "38.973965",
     "longitud": "-0.178539",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46025866"
    }
   },
@@ -60901,7 +60901,7 @@
     "codigo_postal": "46220",
     "latitud": "39.365194",
     "longitud": "-0.458261",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46025878"
    }
   },
@@ -61048,7 +61048,7 @@
     "codigo_postal": "46007",
     "latitud": "39.462199",
     "longitud": "-0.383062",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46025970"
    }
   },
@@ -61111,7 +61111,7 @@
     "codigo_postal": "46113",
     "latitud": "39.546122",
     "longitud": "-0.396495",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46026101"
    }
   },
@@ -62245,7 +62245,7 @@
     "codigo_postal": "46019",
     "latitud": "39.494949",
     "longitud": "-0.366851",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46026974"
    }
   },
@@ -62350,7 +62350,7 @@
     "codigo_postal": "46019",
     "latitud": "39.491821",
     "longitud": "-0.373299",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46027048"
    }
   },
@@ -62539,7 +62539,7 @@
     "codigo_postal": "46017",
     "latitud": "39.440833",
     "longitud": "-0.408125",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46027140"
    }
   },
@@ -62637,14 +62637,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Enric Valor",
+    "nombre": "Centre Epa Municipal Enric Valor",
     "direccion": "Avinguda Santíssim Crist, 1",
     "poblacion": "Aielo de Malferit",
     "municipio": "Aielo de Malferit",
     "codigo_postal": "46812",
     "latitud": "38.878159",
     "longitud": "-0.58985",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027231"
    }
   },
@@ -62658,14 +62658,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Albuixech",
+    "nombre": "Centre Epa Municipal d'Albuixech",
     "direccion": "Camí de Valencia, 30",
     "poblacion": "Albuixech",
     "municipio": "Albuixech",
     "codigo_postal": "46550",
     "latitud": "39.544389",
     "longitud": "-0.327482",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027267"
    }
   },
@@ -62679,14 +62679,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Alcàsser",
+    "nombre": "Centre Epa Municipal d'Alcàsser",
     "direccion": "Carrer San Antonio, 40",
     "poblacion": "Alcàsser",
     "municipio": "Alcàsser",
     "codigo_postal": "46290",
     "latitud": "39.366098",
     "longitud": "-0.446116",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027279"
    }
   },
@@ -62700,14 +62700,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Escola d'Adults d'Alfafar",
+    "nombre": "Centre Epa Municipal Escola d'Adults d'Alfafar",
     "direccion": "Avinguda Blasco Ibáñez, 22",
     "poblacion": "Alfafar",
     "municipio": "Alfafar",
     "codigo_postal": "46910",
     "latitud": "39.424492",
     "longitud": "-0.39186",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027280"
    }
   },
@@ -62721,14 +62721,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal Ramón y Cajal",
+    "nombre": "Centro Epa Municipal Ramón y Cajal",
     "direccion": "Carrer Ramón y Cajal, 18",
     "poblacion": "Anna",
     "municipio": "Anna",
     "codigo_postal": "46820",
     "latitud": "39.021222",
     "longitud": "-0.646368",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027309"
    }
   },
@@ -62742,14 +62742,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Lluís Vives",
+    "nombre": "Centre Epa Municipal Lluís Vives",
     "direccion": "Carrer Depòsit Vell, S/N",
     "poblacion": "Benaguasil",
     "municipio": "Benaguasil",
     "codigo_postal": "46180",
     "latitud": "39.59256",
     "longitud": "-0.588981",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027322"
    }
   },
@@ -62763,14 +62763,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Benetússer",
+    "nombre": "Centre Epa Municipal de Benetússer",
     "direccion": "Plaça Cardenal Benlloch, S/N",
     "poblacion": "Benetússer",
     "municipio": "Benetússer",
     "codigo_postal": "46910",
     "latitud": "39.424015",
     "longitud": "-0.401124",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027334"
    }
   },
@@ -62784,14 +62784,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Buñol",
+    "nombre": "Centro Epa Municipal de Buñol",
     "direccion": "Carrer el Portal, 20",
     "poblacion": "Buñol",
     "municipio": "Buñol",
     "codigo_postal": "46360",
     "latitud": "39.419082",
     "longitud": "-0.789084",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027346"
    }
   },
@@ -62805,14 +62805,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Canals",
+    "nombre": "Centre Epa Municipal de Canals",
     "direccion": "Carrer San Juan de Ribera, 48",
     "poblacion": "Canals",
     "municipio": "Canals",
     "codigo_postal": "46650",
     "latitud": "38.963363",
     "longitud": "-0.577391",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027358"
    }
   },
@@ -62826,14 +62826,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de l'Alcúdia de Crespins",
+    "nombre": "Centre Epa Municipal de l'Alcúdia de Crespins",
     "direccion": "Carrer Padre Sanchis, 10",
     "poblacion": "L'Alcúdia de Crespins",
     "municipio": "L'Alcúdia de Crespins",
     "codigo_postal": "46690",
     "latitud": "38.973627",
     "longitud": "-0.591915",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027450"
    }
   },
@@ -62847,14 +62847,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Marines",
+    "nombre": "Centro Epa Municipal de Marines",
     "direccion": "Plaça Cristo de las Mercedes, S/N",
     "poblacion": "Marines",
     "municipio": "Marines",
     "codigo_postal": "46163",
     "latitud": "39.674601",
     "longitud": "-0.562089",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027474"
    }
   },
@@ -62868,14 +62868,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Massanassa",
+    "nombre": "Centre Epa Municipal de Massanassa",
     "direccion": "Plaça l'Alqueria de Sòria, S/N",
     "poblacion": "Massanassa",
     "municipio": "Massanassa",
     "codigo_postal": "46470",
     "latitud": "39.415702",
     "longitud": "-0.402986",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027486"
    }
   },
@@ -62889,14 +62889,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Moixent",
+    "nombre": "Centre Epa Municipal de Moixent",
     "direccion": "Carrer Santas Reliquias, 3",
     "poblacion": "Moixent",
     "municipio": "Moixent",
     "codigo_postal": "46640",
     "latitud": "38.874446",
     "longitud": "-0.754859",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027498"
    }
   },
@@ -62910,14 +62910,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Moncada",
+    "nombre": "Centre Epa Municipal de Moncada",
     "direccion": "Carrer Negre, 27",
     "poblacion": "Montcada",
     "municipio": "Montcada",
     "codigo_postal": "46113",
     "latitud": "39.546602",
     "longitud": "-0.392203",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027504"
    }
   },
@@ -62931,14 +62931,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Doctor Esplugues",
+    "nombre": "Centre Epa Municipal Doctor Esplugues",
     "direccion": "Carrer Alacant, 59",
     "poblacion": "Montaverner",
     "municipio": "Montaverner",
     "codigo_postal": "46892",
     "latitud": "38.88639",
     "longitud": "-0.496058",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027516"
    }
   },
@@ -62952,14 +62952,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Picanya",
+    "nombre": "Centre Epa Municipal de Picanya",
     "direccion": "Carrer Bonavista, 2",
     "poblacion": "Picanya",
     "municipio": "Picanya",
     "codigo_postal": "46210",
     "latitud": "39.436682",
     "longitud": "-0.437157",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027531"
    }
   },
@@ -62973,14 +62973,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Polinyà de Xúquer",
+    "nombre": "Centre Epa Municipal de Polinyà de Xúquer",
     "direccion": "Carrer Trevijano Fos, 10",
     "poblacion": "Polinyà de Xúquer",
     "municipio": "Polinyà de Xúquer",
     "codigo_postal": "46688",
     "latitud": "39.196567",
     "longitud": "-0.371454",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027541"
    }
   },
@@ -62994,14 +62994,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Quatretonda",
+    "nombre": "Centre Epa Municipal de Quatretonda",
     "direccion": "Carrer Crist de la Fe, 88",
     "poblacion": "Quatretonda",
     "municipio": "Quatretonda",
     "codigo_postal": "46837",
     "latitud": "38.945283",
     "longitud": "-0.399231",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027553"
    }
   },
@@ -63015,14 +63015,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Rafelbunyol",
+    "nombre": "Centre Epa Municipal de Rafelbunyol",
     "direccion": "Carrer Doctor Miguel Romeu, 13",
     "poblacion": "Rafelbunyol",
     "municipio": "Rafelbunyol",
     "codigo_postal": "46138",
     "latitud": "39.58846",
     "longitud": "-0.332846",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027565"
    }
   },
@@ -63036,14 +63036,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Silla",
+    "nombre": "Centre Epa Municipal de Silla",
     "direccion": "Carrer Pere el Cerimoniós, 11",
     "poblacion": "Silla",
     "municipio": "Silla",
     "codigo_postal": "46460",
     "latitud": "39.368404",
     "longitud": "-0.411759",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027607"
    }
   },
@@ -63057,14 +63057,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Tavernes Blanques",
+    "nombre": "Centre Epa Municipal de Tavernes Blanques",
     "direccion": "Parc Rei en Jaume, S/N",
     "poblacion": "Tavernes Blanques",
     "municipio": "Tavernes Blanques",
     "codigo_postal": "46016",
     "latitud": "39.503196",
     "longitud": "-0.361776",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027620"
    }
   },
@@ -63078,14 +63078,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Vinalesa",
+    "nombre": "Centre Epa Municipal de Vinalesa",
     "direccion": "Carrer dels Jocs, S/N",
     "poblacion": "Vinalesa",
     "municipio": "Vinalesa",
     "codigo_postal": "46114",
     "latitud": "39.538862",
     "longitud": "-0.370794",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027632"
    }
   },
@@ -63141,14 +63141,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Albalat dels Sorells",
+    "nombre": "Centre Epa Municipal d'Albalat dels Sorells",
     "direccion": "Carrer les Escoles, 5",
     "poblacion": "Albalat dels Sorells",
     "municipio": "Albalat dels Sorells",
     "codigo_postal": "46135",
     "latitud": "39.543243",
     "longitud": "-0.34752",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027711"
    }
   },
@@ -63162,14 +63162,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Alboraia",
+    "nombre": "Centre Epa Municipal d'Alboraia",
     "direccion": "Carrer Canonge Julià, 33",
     "poblacion": "Alboraia",
     "municipio": "Alboraia",
     "codigo_postal": "46120",
     "latitud": "39.501032",
     "longitud": "-0.352557",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027723"
    }
   },
@@ -63183,14 +63183,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Alginet",
+    "nombre": "Centre Epa Municipal d'Alginet",
     "direccion": "Carrer Pepita Creus, 18",
     "poblacion": "Alginet",
     "municipio": "Alginet",
     "codigo_postal": "46230",
     "latitud": "39.262632",
     "longitud": "-0.474484",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027735"
    }
   },
@@ -63204,14 +63204,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Benifaió",
+    "nombre": "Centre Epa Municipal de Benifaió",
     "direccion": "Carrer Vicente Medina, 22",
     "poblacion": "Benifaió",
     "municipio": "Benifaió",
     "codigo_postal": "46450",
     "latitud": "39.286667",
     "longitud": "-0.425115",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027759"
    }
   },
@@ -63225,14 +63225,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Manuel Santonja Domínguez",
+    "nombre": "Centre Epa Municipal Manuel Santonja Domínguez",
     "direccion": "Carrer Santa Agueda, S/N",
     "poblacion": "Bocairent",
     "municipio": "Bocairent",
     "codigo_postal": "46880",
     "latitud": "38.765022",
     "longitud": "-0.61244",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027760"
    }
   },
@@ -63246,14 +63246,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Foios",
+    "nombre": "Centre Epa Municipal de Foios",
     "direccion": "Carrer Ruiz de Lihory, 13",
     "poblacion": "Foios",
     "municipio": "Foios",
     "codigo_postal": "46134",
     "latitud": "39.537802",
     "longitud": "-0.353824",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027784"
    }
   },
@@ -63267,14 +63267,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Godelleta",
+    "nombre": "Centro Epa Municipal de Godelleta",
     "direccion": "Carrer San Pedro, 11",
     "poblacion": "Godelleta",
     "municipio": "Godelleta",
     "codigo_postal": "46388",
     "latitud": "39.423356",
     "longitud": "-0.687665",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027796"
    }
   },
@@ -63288,14 +63288,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de la Font d'En Carròs",
+    "nombre": "Centre Epa Municipal de la Font d'En Carròs",
     "direccion": "Carrer 9 d'Octubre, 31",
     "poblacion": "La Font d'En Carròs",
     "municipio": "La Font d'En Carròs",
     "codigo_postal": "46717",
     "latitud": "38.916151",
     "longitud": "-0.168791",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46027802"
    }
   },
@@ -63484,7 +63484,7 @@
     "codigo_postal": "46120",
     "latitud": "39.501066",
     "longitud": "-0.354969",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46028028"
    }
   },
@@ -63561,14 +63561,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Agullent",
+    "nombre": "Centre Epa Municipal d'Agullent",
     "direccion": "Carrer Major, 4",
     "poblacion": "Agullent",
     "municipio": "Agullent",
     "codigo_postal": "46890",
     "latitud": "38.822541",
     "longitud": "-0.547847",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028120"
    }
   },
@@ -63582,14 +63582,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Concepción Carpi",
+    "nombre": "Centre Epa Municipal Concepción Carpi",
     "direccion": "Carrer Arqueòleg Ballester, 45",
     "poblacion": "Albaida",
     "municipio": "Albaida",
     "codigo_postal": "46860",
     "latitud": "38.836975",
     "longitud": "-0.514925",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028132"
    }
   },
@@ -64282,7 +64282,7 @@
     "codigo_postal": "46008",
     "latitud": "39.471571",
     "longitud": "-0.389729",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46028569"
    }
   },
@@ -64345,7 +64345,7 @@
     "codigo_postal": "46600",
     "latitud": "39.14905",
     "longitud": "-0.440065",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46028612"
    }
   },
@@ -64464,14 +64464,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Alborache",
+    "nombre": "Centro Epa Municipal de Alborache",
     "direccion": "Plaça España, 4",
     "poblacion": "Alborache",
     "municipio": "Alborache",
     "codigo_postal": "46369",
     "latitud": "39.393017",
     "longitud": "-0.774246",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028697"
    }
   },
@@ -64485,14 +64485,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Alfara del Patriarca",
+    "nombre": "Centre Epa Municipal d'Alfara del Patriarca",
     "direccion": "Carrer San Juan de Ribera, 6",
     "poblacion": "Alfara del Patriarca",
     "municipio": "Alfara del Patriarca",
     "codigo_postal": "46115",
     "latitud": "39.544749",
     "longitud": "-0.385565",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028703"
    }
   },
@@ -64506,14 +64506,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal d'Almàssera",
+    "nombre": "Centre Epa Municipal d'Almàssera",
     "direccion": "Carrer Carraixet, 2",
     "poblacion": "Almàssera",
     "municipio": "Almàssera",
     "codigo_postal": "46132",
     "latitud": "39.512929",
     "longitud": "-0.357718",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028715"
    }
   },
@@ -64527,14 +64527,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Bellreguard",
+    "nombre": "Centre Epa Municipal de Bellreguard",
     "direccion": "Carrer Mondúver, S/N",
     "poblacion": "Bellreguard",
     "municipio": "Bellreguard",
     "codigo_postal": "46713",
     "latitud": "38.945404",
     "longitud": "-0.164554",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028727"
    }
   },
@@ -64548,14 +64548,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Benigánim",
+    "nombre": "Centre Epa Municipal de Benigánim",
     "direccion": "Carrer Moncada, 14-2",
     "poblacion": "Benigànim",
     "municipio": "Benigànim",
     "codigo_postal": "46830",
     "latitud": "38.943105",
     "longitud": "-0.445",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028739"
    }
   },
@@ -64569,14 +64569,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Beniparrell",
+    "nombre": "Centre Epa Municipal de Beniparrell",
     "direccion": "Carrer Blasco Ibáñez, 5",
     "poblacion": "Beniparrell",
     "municipio": "Beniparrell",
     "codigo_postal": "46469",
     "latitud": "39.381479",
     "longitud": "-0.411665",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028740"
    }
   },
@@ -64590,14 +64590,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Bétera",
+    "nombre": "Centre Epa Municipal de Bétera",
     "direccion": "Avinguda València, 26",
     "poblacion": "Bétera",
     "municipio": "Bétera",
     "codigo_postal": "46117",
     "latitud": "39.583858",
     "longitud": "-0.456067",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028752"
    }
   },
@@ -64611,14 +64611,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Bonrepòs i Mirambell",
+    "nombre": "Centre Epa Municipal de Bonrepòs i Mirambell",
     "direccion": "Carrer Verge del Pilar, 28",
     "poblacion": "Bonrepòs i Mirambell",
     "municipio": "Bonrepòs i Mirambell",
     "codigo_postal": "46131",
     "latitud": "39.518807",
     "longitud": "-0.366309",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028764"
    }
   },
@@ -64632,14 +64632,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Cortes de Pallás",
+    "nombre": "Centro Epa Municipal de Cortes de Pallás",
     "direccion": "Carrer Ruhaya, S/N",
     "poblacion": "Cortes de Pallás",
     "municipio": "Cortes de Pallás",
     "codigo_postal": "46199",
     "latitud": "39.240738",
     "longitud": "-0.944062",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028791"
    }
   },
@@ -64653,14 +64653,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Puig",
+    "nombre": "Centre Epa Municipal de Puig",
     "direccion": "Plaça Mariano Benlliure, S/N",
     "poblacion": "El Puig de Santa Maria",
     "municipio": "El Puig de Santa Maria",
     "codigo_postal": "46540",
     "latitud": "39.587798",
     "longitud": "-0.301861",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028806"
    }
   },
@@ -64674,14 +64674,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Fontanars dels Alforins",
+    "nombre": "Centre Epa Municipal de Fontanars dels Alforins",
     "direccion": "Carrer de les Escoles, 1",
     "poblacion": "Fontanars dels Alforins",
     "municipio": "Fontanars dels Alforins",
     "codigo_postal": "46635",
     "latitud": "38.781906",
     "longitud": "-0.784337",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028818"
    }
   },
@@ -64695,14 +64695,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Guadassuar",
+    "nombre": "Centre Epa Municipal de Guadassuar",
     "direccion": "Carrer Gran Vía, 79",
     "poblacion": "Guadassuar",
     "municipio": "Guadassuar",
     "codigo_postal": "46610",
     "latitud": "39.18816",
     "longitud": "-0.477026",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028821"
    }
   },
@@ -64716,14 +64716,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Jarafuel",
+    "nombre": "Centro Epa Municipal de Jarafuel",
     "direccion": "Avinguda del País Valenciano, 39",
     "poblacion": "Jarafuel",
     "municipio": "Jarafuel",
     "codigo_postal": "46623",
     "latitud": "39.141343",
     "longitud": "-1.074707",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028831"
    }
   },
@@ -64737,14 +64737,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Pedralba",
+    "nombre": "Centro Epa Municipal de Pedralba",
     "direccion": "Carrer San Miguel, S/N",
     "poblacion": "Pedralba",
     "municipio": "Pedralba",
     "codigo_postal": "46164",
     "latitud": "39.607606",
     "longitud": "-0.725774",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028843"
    }
   },
@@ -64821,14 +64821,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de la Font de la Figuera",
+    "nombre": "Centre Epa Municipal de la Font de la Figuera",
     "direccion": "Travessia Raquel Paya, S/N",
     "poblacion": "La Font de la Figuera",
     "municipio": "La Font de la Figuera",
     "codigo_postal": "46630",
     "latitud": "38.805663",
     "longitud": "-0.877469",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028934"
    }
   },
@@ -64842,14 +64842,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de la Pobla de Farnals",
+    "nombre": "Centre Epa Municipal de la Pobla de Farnals",
     "direccion": "Carrer les Escoles, 2",
     "poblacion": "La Pobla de Farnals",
     "municipio": "La Pobla de Farnals",
     "codigo_postal": "46139",
     "latitud": "39.578529",
     "longitud": "-0.3268",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028946"
    }
   },
@@ -64863,14 +64863,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Muncipal Dr.D.Alejandro Tormo Micó",
+    "nombre": "Centre Epa Muncipal Dr.D.Alejandro Tormo Micó",
     "direccion": "Carrer Óscar Durich, 38",
     "poblacion": "La Pobla del Duc",
     "municipio": "La Pobla del Duc",
     "codigo_postal": "46840",
     "latitud": "38.903583",
     "longitud": "-0.418918",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028958"
    }
   },
@@ -64884,14 +64884,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de l'Alqueria de la Comtessa",
+    "nombre": "Centre Epa Municipal de l'Alqueria de la Comtessa",
     "direccion": "Carrer Sant Jaume, 1",
     "poblacion": "L'Alqueria de la Comtessa",
     "municipio": "L'Alqueria de la Comtessa",
     "codigo_postal": "46715",
     "latitud": "38.936258",
     "longitud": "-0.154774",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028971"
    }
   },
@@ -64905,14 +64905,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de l'Eliana",
+    "nombre": "Centre Epa Municipal de l'Eliana",
     "direccion": "Avinguda Parc, S/N",
     "poblacion": "L'Eliana",
     "municipio": "L'Eliana",
     "codigo_postal": "46183",
     "latitud": "39.566165",
     "longitud": "-0.534199",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028983"
    }
   },
@@ -64926,14 +64926,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal María de Vidaura",
+    "nombre": "Centre Epa Municipal María de Vidaura",
     "direccion": "Carrer Sant Domenech, 18",
     "poblacion": "Llutxent",
     "municipio": "Llutxent",
     "codigo_postal": "46838",
     "latitud": "38.942913",
     "longitud": "-0.356154",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46028995"
    }
   },
@@ -64947,14 +64947,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Font Nova",
+    "nombre": "Centre Epa Municipal Font Nova",
     "direccion": "Carrer Font Nova, S/N",
     "poblacion": "L'Olleria",
     "municipio": "L'Olleria",
     "codigo_postal": "46850",
     "latitud": "38.910535",
     "longitud": "-0.546795",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029008"
    }
   },
@@ -64989,14 +64989,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Massamagrell",
+    "nombre": "Centre Epa Municipal de Massamagrell",
     "direccion": "Avinguda de la Magdalena, S/N",
     "poblacion": "Massamagrell",
     "municipio": "Massamagrell",
     "codigo_postal": "46130",
     "latitud": "39.571657",
     "longitud": "-0.336875",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029033"
    }
   },
@@ -65010,14 +65010,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Meliana",
+    "nombre": "Centre Epa Municipal de Meliana",
     "direccion": "Carrer María Manglano, 2",
     "poblacion": "Meliana",
     "municipio": "Meliana",
     "codigo_postal": "46133",
     "latitud": "39.530633",
     "longitud": "-0.346488",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029045"
    }
   },
@@ -65031,14 +65031,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Joanot Martorell",
+    "nombre": "Centre Epa Municipal Joanot Martorell",
     "direccion": "Passeig Jaume I, 6",
     "poblacion": "Oliva",
     "municipio": "Oliva",
     "codigo_postal": "46780",
     "latitud": "38.923802",
     "longitud": "-0.121686",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029057"
    }
   },
@@ -65052,14 +65052,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Paiporta",
+    "nombre": "Centre Epa Municipal de Paiporta",
     "direccion": "Carrer Doctor López Trigo, S/N",
     "poblacion": "Paiporta",
     "municipio": "Paiporta",
     "codigo_postal": "46200",
     "latitud": "39.430902",
     "longitud": "-0.41723",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029069"
    }
   },
@@ -65073,14 +65073,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Bolomor",
+    "nombre": "Centre Epa Municipal Bolomor",
     "direccion": "Carrer Mestre Sansaloni, 3",
     "poblacion": "Tavernes de la Valldigna",
     "municipio": "Tavernes de la Valldigna",
     "codigo_postal": "46760",
     "latitud": "39.070067",
     "longitud": "-0.26193",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029082"
    }
   },
@@ -65094,14 +65094,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Turís",
+    "nombre": "Centre Epa Municipal de Turís",
     "direccion": "Carrer Jaume I, 20",
     "poblacion": "Turís",
     "municipio": "Turís",
     "codigo_postal": "46389",
     "latitud": "39.391563",
     "longitud": "-0.712552",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029094"
    }
   },
@@ -65115,14 +65115,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Utiel",
+    "nombre": "Centro Epa Municipal de Utiel",
     "direccion": "Plaça Fausto Pérez, S/N",
     "poblacion": "Utiel",
     "municipio": "Utiel",
     "codigo_postal": "46300",
     "latitud": "39.568667",
     "longitud": "-1.210722",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029100"
    }
   },
@@ -65136,14 +65136,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Alonso Latorre",
+    "nombre": "Centre Epa Municipal Alonso Latorre",
     "direccion": "Plaça Constitución, 7",
     "poblacion": "Vilamarxant",
     "municipio": "Vilamarxant",
     "codigo_postal": "46191",
     "latitud": "39.568304",
     "longitud": "-0.620714",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029112"
    }
   },
@@ -65157,14 +65157,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Vilallonga",
+    "nombre": "Centre Epa Municipal de Vilallonga",
     "direccion": "Carrer de la Paz, 12",
     "poblacion": "Vilallonga",
     "municipio": "Vilallonga",
     "codigo_postal": "46720",
     "latitud": "38.885186",
     "longitud": "-0.206676",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029124"
    }
   },
@@ -65178,14 +65178,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de Xeraco",
+    "nombre": "Centre Epa Municipal de Xeraco",
     "direccion": "Carrer Consell, S/N",
     "poblacion": "Xeraco",
     "municipio": "Xeraco",
     "codigo_postal": "46770",
     "latitud": "39.029673",
     "longitud": "-0.216548",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029136"
    }
   },
@@ -65304,14 +65304,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Mestre Rivero",
+    "nombre": "Centre Epa Municipal Mestre Rivero",
     "direccion": "Plaça Maestro Albuixech, 2",
     "poblacion": "Alberic",
     "municipio": "Alberic",
     "codigo_postal": "46260",
     "latitud": "39.117367",
     "longitud": "-0.516391",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029331"
    }
   },
@@ -65325,14 +65325,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Cullera",
+    "nombre": "Centre Epa Municipal Cullera",
     "direccion": "Carrer Sueca, S/n. C.Valencia, S/N",
     "poblacion": "Cullera",
     "municipio": "Cullera",
     "codigo_postal": "46400",
     "latitud": "39.168034",
     "longitud": "-0.258672",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029343"
    }
   },
@@ -65346,14 +65346,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Muncipal",
+    "nombre": "Centre Epa Muncipal",
     "direccion": "Carrer Salvador Botella, S/N",
     "poblacion": "Almussafes",
     "municipio": "Almussafes",
     "codigo_postal": "46440",
     "latitud": "39.29046",
     "longitud": "-0.417749",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029355"
    }
   },
@@ -65367,14 +65367,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal La Pobla Llarga",
+    "nombre": "Centre Epa Municipal La Pobla Llarga",
     "direccion": "Carrer Glorieta, S/N",
     "poblacion": "La Pobla Llarga",
     "municipio": "La Pobla Llarga",
     "codigo_postal": "46670",
     "latitud": "39.08448",
     "longitud": "-0.476446",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029367"
    }
   },
@@ -65388,14 +65388,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Escola d'Adults Sedaví II",
+    "nombre": "Centre Epa Municipal Escola d'Adults Sedaví II",
     "direccion": "Carrer Valencia, 20",
     "poblacion": "Sedaví",
     "municipio": "Sedaví",
     "codigo_postal": "46910",
     "latitud": "39.423377",
     "longitud": "-0.383502",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029380"
    }
   },
@@ -65409,14 +65409,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Enric Valor",
+    "nombre": "Centre Epa Municipal Enric Valor",
     "direccion": "Carrer Picasso, 16",
     "poblacion": "L'Alcúdia",
     "municipio": "L'Alcúdia",
     "codigo_postal": "46250",
     "latitud": "39.198193",
     "longitud": "-0.507876",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029392"
    }
   },
@@ -65430,14 +65430,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Albal",
+    "nombre": "Centre Epa Municipal Albal",
     "direccion": "Carrer Senyera, 4",
     "poblacion": "Albal",
     "municipio": "Albal",
     "codigo_postal": "46470",
     "latitud": "39.397564",
     "longitud": "-0.411966",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029409"
    }
   },
@@ -65451,14 +65451,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Burjassot",
+    "nombre": "Centre Epa Municipal Burjassot",
     "direccion": "Carrer José Carsí, 10",
     "poblacion": "Burjassot",
     "municipio": "Burjassot",
     "codigo_postal": "46100",
     "latitud": "39.508594",
     "longitud": "-0.408871",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029422"
    }
   },
@@ -65773,7 +65773,7 @@
     "codigo_postal": "46007",
     "latitud": "39.464178",
     "longitud": "-0.384521",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46029628"
    }
   },
@@ -65892,14 +65892,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal de la Pobla de Vallbona",
+    "nombre": "Centre Epa Municipal de la Pobla de Vallbona",
     "direccion": "Carrer Senyera, 31",
     "poblacion": "La Pobla de Vallbona",
     "municipio": "La Pobla de Vallbona",
     "codigo_postal": "46185",
     "latitud": "39.591304",
     "longitud": "-0.553193",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029690"
    }
   },
@@ -65976,14 +65976,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Paz Mínguez",
+    "nombre": "Centre Epa Municipal Paz Mínguez",
     "direccion": "Carrer la Sèquia, 16",
     "poblacion": "Castelló",
     "municipio": "Castelló",
     "codigo_postal": "46270",
     "latitud": "39.077484",
     "longitud": "-0.513976",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029756"
    }
   },
@@ -65997,14 +65997,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centro FPA Municipal de Cheste",
+    "nombre": "Centro Epa Municipal de Cheste",
     "direccion": "Carrer Pedralba, 21-23",
     "poblacion": "Cheste",
     "municipio": "Cheste",
     "codigo_postal": "46380",
     "latitud": "39.496474",
     "longitud": "-0.683877",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029768"
    }
   },
@@ -66165,14 +66165,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Número 2 d'Alfafar",
+    "nombre": "Centre Epa Municipal Número 2 d'Alfafar",
     "direccion": "Barri d'Orba, 22",
     "poblacion": "Alfafar",
     "municipio": "Alfafar",
     "codigo_postal": "46910",
     "latitud": "39.41582",
     "longitud": "-0.396307",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029938"
    }
   },
@@ -66207,14 +66207,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Número 2 de Picanya",
+    "nombre": "Centre Epa Municipal Número 2 de Picanya",
     "direccion": "Avinguda Senyera, 35",
     "poblacion": "Picanya",
     "municipio": "Picanya",
     "codigo_postal": "46210",
     "latitud": "39.433409",
     "longitud": "-0.429727",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46029963"
    }
   },
@@ -66270,14 +66270,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal la Barraca",
+    "nombre": "Centre Epa Municipal la Barraca",
     "direccion": "Carrer la Barraca, 25",
     "poblacion": "Puçol",
     "municipio": "Puçol",
     "codigo_postal": "46530",
     "latitud": "39.614516",
     "longitud": "-0.309538",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46030072"
    }
   },
@@ -66291,14 +66291,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Carlet",
+    "nombre": "Centre Epa Municipal Carlet",
     "direccion": "Avinguda Blasco Ibáñez, 2",
     "poblacion": "Carlet",
     "municipio": "Carlet",
     "codigo_postal": "46240",
     "latitud": "39.22778",
     "longitud": "-0.524187",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46030084"
    }
   },
@@ -66438,14 +66438,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Número 2 de Canals",
+    "nombre": "Centre Epa Municipal Número 2 de Canals",
     "direccion": "Avinguda Jaume I, S/N",
     "poblacion": "Canals",
     "municipio": "Canals",
     "codigo_postal": "46650",
     "latitud": "38.967851",
     "longitud": "-0.581707",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46030199"
    }
   },
@@ -66963,14 +66963,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Esteve Paluzié",
+    "nombre": "Centre Epa Municipal Esteve Paluzié",
     "direccion": "Avinguda Rambleta, 9",
     "poblacion": "Catarroja",
     "municipio": "Catarroja",
     "codigo_postal": "46470",
     "latitud": "39.409266",
     "longitud": "-0.405067",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46030552"
    }
   },
@@ -67089,14 +67089,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal la Botaia",
+    "nombre": "Centre Epa Municipal la Botaia",
     "direccion": "Carrer Santander, 1",
     "poblacion": "Riba-Roja de Túria",
     "municipio": "Riba-Roja de Túria",
     "codigo_postal": "46190",
     "latitud": "39.547034",
     "longitud": "-0.572281",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46030679"
    }
   },
@@ -67299,14 +67299,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Atzeneta d'Albaida",
+    "nombre": "Centre Epa Municipal Atzeneta d'Albaida",
     "direccion": "Carrer Cirilo Tormo, 1",
     "poblacion": "Atzeneta d'Albaida",
     "municipio": "Atzeneta d'Albaida",
     "codigo_postal": "46869",
     "latitud": "38.831743",
     "longitud": "-0.498923",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46030837"
    }
   },
@@ -69196,7 +69196,7 @@
     "codigo_postal": "46007",
     "latitud": "39.461279",
     "longitud": "-0.382354",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46032196"
    }
   },
@@ -69574,7 +69574,7 @@
     "codigo_postal": "46022",
     "latitud": "39.468071",
     "longitud": "-0.348558",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46032469"
    }
   },
@@ -69840,14 +69840,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre FPA Municipal Patacona",
+    "nombre": "Centre Epa Municipal Patacona",
     "direccion": "Avinguda Vicente Blasco Ibáñez Novelista, S/N",
     "poblacion": "Alboraia",
     "municipio": "Alboraia",
     "codigo_postal": "46120",
     "latitud": "39.485313",
     "longitud": "-0.327913",
-    "tipo_centro": "Centro Docente Público de Formación Básica de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46032676"
    }
   },
@@ -70162,7 +70162,7 @@
     "codigo_postal": "46002",
     "latitud": "39.467721",
     "longitud": "-0.37597",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46032883"
    }
   },
@@ -70246,7 +70246,7 @@
     "codigo_postal": "46007",
     "latitud": "39.457274",
     "longitud": "-0.386933",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46032937"
    }
   },
@@ -71170,7 +71170,7 @@
     "codigo_postal": "46021",
     "latitud": "39.478159",
     "longitud": "-0.347017",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46033681"
    }
   },
@@ -71926,7 +71926,7 @@
     "codigo_postal": "46009",
     "latitud": "39.48237",
     "longitud": "-0.388094",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034259"
    }
   },
@@ -72031,7 +72031,7 @@
     "codigo_postal": "46007",
     "latitud": "39.459766",
     "longitud": "-0.383844",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034338"
    }
   },
@@ -72073,7 +72073,7 @@
     "codigo_postal": "46007",
     "latitud": "39.465893",
     "longitud": "-0.383341",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034363"
    }
   },
@@ -72493,7 +72493,7 @@
     "codigo_postal": "46020",
     "latitud": "39.485934",
     "longitud": "-0.357074",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034651"
    }
   },
@@ -72619,7 +72619,7 @@
     "codigo_postal": "46010",
     "latitud": "39.478568",
     "longitud": "-0.366445",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034740"
    }
   },
@@ -72787,7 +72787,7 @@
     "codigo_postal": "46020",
     "latitud": "39.48753",
     "longitud": "-0.361294",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034843"
    }
   },
@@ -72850,7 +72850,7 @@
     "codigo_postal": "46007",
     "latitud": "39.46941",
     "longitud": "-0.382301",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034909"
    }
   },
@@ -72976,7 +72976,7 @@
     "codigo_postal": "46800",
     "latitud": "38.9917",
     "longitud": "-0.524851",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46034983"
    }
   },
@@ -73102,7 +73102,7 @@
     "codigo_postal": "46120",
     "latitud": "39.49618",
     "longitud": "-0.354127",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46035100"
    }
   },
@@ -73270,7 +73270,7 @@
     "codigo_postal": "46115",
     "latitud": "39.547434",
     "longitud": "-0.386671",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46035252"
    }
   },
@@ -73984,7 +73984,7 @@
     "codigo_postal": "46018",
     "latitud": "39.468651",
     "longitud": "-0.397431",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46035811"
    }
   },
@@ -74754,14 +74754,14 @@
     ]
    },
    "properties": {
-    "nombre": "Centre Públic FPA Vicent Ventura",
+    "nombre": "Centre Públic Epa Vicent Ventura",
     "direccion": "Plaça Doctor Berenguer Ferrer, 11",
     "poblacion": "València",
     "municipio": "València",
     "codigo_postal": "46014",
     "latitud": "39.466635",
     "longitud": "-0.408737",
-    "tipo_centro": "Centro Público de Formación de Personas Adultas",
+    "tipo_centro": "Centro Público de Educación de Personas Adultas",
     "codigo": "46036311"
    }
   },
@@ -74992,7 +74992,7 @@
     "codigo_postal": "46600",
     "latitud": "39.157748",
     "longitud": "-0.437407",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46036505"
    }
   },
@@ -75727,7 +75727,7 @@
     "codigo_postal": "46024",
     "latitud": "39.459798",
     "longitud": "-0.33215",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46036967"
    }
   },
@@ -75811,7 +75811,7 @@
     "codigo_postal": "46014",
     "latitud": "39.458618",
     "longitud": "-0.405382",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037005"
    }
   },
@@ -75937,7 +75937,7 @@
     "codigo_postal": "46980",
     "latitud": "39.546945",
     "longitud": "-0.459422",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037066"
    }
   },
@@ -76021,7 +76021,7 @@
     "codigo_postal": "46015",
     "latitud": "39.486674",
     "longitud": "-0.394538",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037121"
    }
   },
@@ -76462,7 +76462,7 @@
     "codigo_postal": "46007",
     "latitud": "39.46315",
     "longitud": "-0.382379",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037418"
    }
   },
@@ -76504,7 +76504,7 @@
     "codigo_postal": "46007",
     "latitud": "39.460238",
     "longitud": "-0.385511",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037431"
    }
   },
@@ -76672,7 +76672,7 @@
     "codigo_postal": "46100",
     "latitud": "39.501552",
     "longitud": "-0.410073",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037650"
    }
   },
@@ -76840,7 +76840,7 @@
     "codigo_postal": "46015",
     "latitud": "39.485668",
     "longitud": "-0.398498",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037753"
    }
   },
@@ -76882,7 +76882,7 @@
     "codigo_postal": "46007",
     "latitud": "39.4624",
     "longitud": "-0.382473",
-    "tipo_centro": "Centro Privado Formación Profesional Específica",
+    "tipo_centro": "Centro Privado de Formación Profesional",
     "codigo": "46037789"
    }
   },
@@ -77010,6 +77010,27 @@
     "longitud": "-1.202006",
     "tipo_centro": "Escuela Privada de Música",
     "codigo": "46037871"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.50018,
+     -0.349236
+    ]
+   },
+   "properties": {
+    "nombre": "Escuela Privada de Música Cordes Espai Educatiu",
+    "direccion": "Carrer Miracle, 23",
+    "poblacion": "Alboraia",
+    "municipio": "Alboraia",
+    "codigo_postal": "46120",
+    "latitud": "-0.349236",
+    "longitud": "39.50018",
+    "tipo_centro": "Escuela Privada de Música",
+    "codigo": "46037911"
    }
   }
  ]
