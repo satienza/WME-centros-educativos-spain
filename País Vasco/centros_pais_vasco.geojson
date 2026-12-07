@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "fuente": {
   "url": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/centros_docentes_no_universit/es_euskadi/adjuntos/dirgennouniv.csv",
-  "actualizado": "2026-11-23"
+  "actualizado": "2026-11-30"
  },
  "features": [
   {

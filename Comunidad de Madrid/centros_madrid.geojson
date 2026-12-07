@@ -34458,7 +34458,7 @@
     ]
    },
    "properties": {
-    "nombre": "CEXTRAN ESP Montessori School el Enebral (Britanico)",
+    "nombre": "CEXTRAN ESP British Montessori S el Enebral (Britanico)",
     "direccion": "Paseo Belmas, 2",
     "poblacion": "Collado Villalba",
     "municipio": "Collado Villalba",
@@ -41871,7 +41871,7 @@
     ]
    },
    "properties": {
-    "nombre": "EIPR Lunalunera",
+    "nombre": "EIPR Iris III",
     "direccion": "Avenida de los Labradores, 5",
     "poblacion": "Tres Cantos",
     "municipio": "Tres Cantos",
@@ -49693,27 +49693,6 @@
     "longitud": "-3.7782",
     "tipo_centro": "Escuela Infantil",
     "codigo": "28063209"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -3.6371,
-     40.4666
-    ]
-   },
-   "properties": {
-    "nombre": "EIPR Mi Primer Cole 4",
-    "direccion": "Calle de Tiberíades, 10",
-    "poblacion": "Madrid",
-    "municipio": "Madrid",
-    "codigo_postal": "28043",
-    "latitud": "40.4666",
-    "longitud": "-3.6371",
-    "tipo_centro": "Escuela Infantil Privada",
-    "codigo": "28063246"
    }
   },
   {
@@ -58547,7 +58526,7 @@
     ]
    },
    "properties": {
-    "nombre": "EIPR Cerebritos",
+    "nombre": "EIPR Kaleida School",
     "direccion": "Calle de los Claveles, 24",
     "poblacion": "Fuenlabrada",
     "municipio": "Fuenlabrada",
@@ -65267,7 +65246,7 @@
     ]
    },
    "properties": {
-    "nombre": "EIPR The Little One",
+    "nombre": "EIPR Alaria Chamartín",
     "direccion": "Avenida de Alberto Alcocer, 24",
     "poblacion": "Madrid",
     "municipio": "Madrid",
@@ -78927,14 +78906,14 @@
     ]
    },
    "properties": {
-    "nombre": "CPR FPE Cronox Zentro",
+    "nombre": "CAU ENS. DEP. GM/SUP Cronox Zentro",
     "direccion": "Paseo de Tiselius, 5",
     "poblacion": "Getafe",
     "municipio": "Getafe",
     "codigo_postal": "28906",
     "latitud": "40.273",
     "longitud": "-3.7453",
-    "tipo_centro": "Centro Privado de Formación Profesional Específica",
+    "tipo_centro": "Centro Autorizado de Enseñanzas Deportivas Grado Medio y Superior",
     "codigo": "28083521"
    }
   },
@@ -78957,6 +78936,27 @@
     "longitud": "-3.9419",
     "tipo_centro": "Centro Autorizado Elemental de Música",
     "codigo": "28083531"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.0632,
+     40.3543
+    ]
+   },
+   "properties": {
+    "nombre": "CEXTRAN ESP Estrella de Santo Domingo (Ee.Uu)",
+    "direccion": "Calle Carril Antiguo, 36-38",
+    "poblacion": "Sevilla la Nueva",
+    "municipio": "Sevilla la Nueva",
+    "codigo_postal": "28609",
+    "latitud": "40.3543",
+    "longitud": "-4.0632",
+    "tipo_centro": "Centro Docente Extranjero en España",
+    "codigo": "28083543"
    }
   },
   {

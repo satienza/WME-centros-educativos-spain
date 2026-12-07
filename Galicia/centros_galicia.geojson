@@ -22878,8 +22878,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -8.87670516967773,
-     42.0063209533691
+     -8.87680776000002,
+     42.006408954
     ]
    },
    "properties": {
@@ -22888,8 +22888,8 @@
     "poblacion": "Oia",
     "municipio": "Oia",
     "codigo_postal": "36794",
-    "latitud": "42.0063209533691",
-    "longitud": "-8.87670516967773",
+    "latitud": "42.006408954",
+    "longitud": "-8.87680776000002",
     "tipo_centro": "Colegio de Educación Infantil y Primaria",
     "codigo": "36006067"
    }

@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "fuente": {
   "url": "https://dadesobertes.gva.es/dataset/68eb1d94-76d3-4305-8507-e1aab7717d0e/resource/1aa53c3a-4639-41aa-ac85-d58254c428c0/download/centros-docentes-de-la-comunitat-valenciana.csv",
-  "actualizado": "2026-11-29T16:35:02.764482"
+  "actualizado": "2026-12-06T16:35:03.943344"
  },
  "features": [
   {
@@ -34429,18 +34429,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -0.428537,
-     39.156879
+     -0.429277,
+     39.156966
     ]
    },
    "properties": {
     "nombre": "IES José María Parra",
-    "direccion": "Carrer Doctor Francisco Bono, 3",
+    "direccion": "Carrer Doctor Francesc Bono, 7",
     "poblacion": "Alzira",
     "municipio": "Alzira",
     "codigo_postal": "46600",
-    "latitud": "39.156879",
-    "longitud": "-0.428537",
+    "latitud": "39.156966",
+    "longitud": "-0.429277",
     "tipo_centro": "Instituto de Educación Secundaria",
     "codigo": "46000717"
    }
@@ -76569,48 +76569,6 @@
     "longitud": "-0.488503",
     "tipo_centro": "Escuela Infantil de Primer Ciclo",
     "codigo": "46037509"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -0.397234,
-     39.460262
-    ]
-   },
-   "properties": {
-    "nombre": "Escola Privada d'Arts Esceèniques Sargantana Circ Inclusiu",
-    "direccion": "Carrer Virgen de la Cabeza, 35",
-    "poblacion": "València",
-    "municipio": "València",
-    "codigo_postal": "46014",
-    "latitud": "39.460262",
-    "longitud": "-0.397234",
-    "tipo_centro": "Escuela Privada de Artes Escénicas",
-    "codigo": "46037546"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -0.420844,
-     39.504885
-    ]
-   },
-   "properties": {
-    "nombre": "Escola Privada d'Arts Escèniques Ciencia Escénica",
-    "direccion": "Carrer Felipe Valls, 119",
-    "poblacion": "València",
-    "municipio": "València",
-    "codigo_postal": "46035",
-    "latitud": "39.504885",
-    "longitud": "-0.420844",
-    "tipo_centro": "Escuela Privada de Artes Escénicas",
-    "codigo": "46037561"
    }
   },
   {

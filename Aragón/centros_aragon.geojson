@@ -14609,7 +14609,7 @@
     ]
    },
    "properties": {
-    "nombre": "EOI de Calatayud",
+    "nombre": "EOI Johan Ferrández D´heredia",
     "direccion": "Paseo Ramón y Cajal, 1",
     "poblacion": "Calatayud",
     "municipio": "Calatayud",
@@ -22073,27 +22073,6 @@
     "longitud": "-0.9360263",
     "tipo_centro": "Centro Privado de Formación Profesional Específica",
     "codigo": "50020381"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -0.9971593,
-     41.7044695
-    ]
-   },
-   "properties": {
-    "nombre": "CPEI La Piecera",
-    "direccion": "Paseo de la Alborada, 1",
-    "poblacion": "Utebo",
-    "municipio": "Utebo",
-    "codigo_postal": "50180",
-    "latitud": "41.7044695",
-    "longitud": "-0.9971593",
-    "tipo_centro": "Centro Privado de Educación Infantil",
-    "codigo": "50020393"
    }
   },
   {
