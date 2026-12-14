@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "fuente": {
   "url": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/centros_docentes_no_universit/es_euskadi/adjuntos/dirgennouniv.csv",
-  "actualizado": "2026-11-30"
+  "actualizado": "2026-12-07"
  },
  "features": [
   {
@@ -3439,7 +3439,7 @@
    },
    "properties": {
     "nombre": "EIC Bastidako Haurreskola",
-    "direccion": "Calle Larrazuría, 21",
+    "direccion": "Larrazuría, 21",
     "poblacion": "Labastida/bastida",
     "municipio": "Labastida/bastida",
     "codigo_postal": "01330",
@@ -10833,7 +10833,7 @@
    },
    "properties": {
     "nombre": "EIMU Partzuergoa",
-    "direccion": "Elorrondo, S/N",
+    "direccion": "Maria Garaiar, 2 (Egoitza) Eta Arraskuelarre, 12",
     "poblacion": "Oiartzun",
     "municipio": "Oiartzun",
     "codigo_postal": "20180",
@@ -15474,7 +15474,7 @@
     ]
    },
    "properties": {
-    "nombre": "CEIP Concha",
+    "nombre": "CEIP Kontxa",
     "direccion": "Concha, 49",
     "poblacion": "Karrantza Harana/valle de Carranza",
     "municipio": "Karrantza Harana/valle de Carranza",
@@ -19481,27 +19481,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -3.005235,
-     43.3368668
-    ]
-   },
-   "properties": {
-    "nombre": "EIPR El Carmen-Urdaneta",
-    "direccion": "Puerto 18 (Neguri)",
-    "poblacion": "Getxo",
-    "municipio": "Getxo",
-    "codigo_postal": "48992",
-    "latitud": "43.3368668",
-    "longitud": "-3.005235",
-    "tipo_centro": "Escuela Infantil Privada",
-    "codigo": "014752"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -3.0108162,
      43.3512723
     ]
@@ -22603,27 +22582,6 @@
     "longitud": "-3.0326673",
     "tipo_centro": "Centro Privado de Educación Secundaria",
     "codigo": "015234"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -2.8423971,
-     43.3570864
-    ]
-   },
-   "properties": {
-    "nombre": "IMFPB Mungia",
-    "direccion": "Makoaga 2 -Belako 2 Elkartegia",
-    "poblacion": "Mungia",
-    "municipio": "Mungia",
-    "codigo_postal": "48100",
-    "latitud": "43.3570864",
-    "longitud": "-2.8423971",
-    "tipo_centro": "Instituto Municipal de Formación Profesional Básica",
-    "codigo": "015240"
    }
   },
   {
@@ -27356,6 +27314,28 @@
     "tipo_centro": "Escuela de Música Pública",
     "codigo": "016003",
     "geocodificado": "calle"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.887378000000017,
+     43.29058400093217
+    ]
+   },
+   "properties": {
+    "nombre": "CAED Biwak",
+    "direccion": "Astintze Kalea, 4",
+    "poblacion": "Derio",
+    "municipio": "Derio",
+    "codigo_postal": "48160",
+    "latitud": "43.29058400093217",
+    "longitud": "-2.887378000000017",
+    "tipo_centro": "Centro Autorizado de Enseñanzas Deportivas",
+    "codigo": "016013",
+    "geocodificado": "portal"
    }
   }
  ]

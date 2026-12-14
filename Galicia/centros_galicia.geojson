@@ -16998,8 +16998,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -7.79439067840576,
-     42.1903228759766
+     -7.79439067800001,
+     42.190322876
     ]
    },
    "properties": {
@@ -17008,8 +17008,8 @@
     "poblacion": "Allariz",
     "municipio": "Allariz",
     "codigo_postal": "32660",
-    "latitud": "42.1903228759766",
-    "longitud": "-7.79439067840576",
+    "latitud": "42.190322876",
+    "longitud": "-7.79439067800001",
     "tipo_centro": "Colegio de Educación Infantil y Primaria",
     "codigo": "32000058"
    }
