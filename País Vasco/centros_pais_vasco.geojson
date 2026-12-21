@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "fuente": {
   "url": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/centros_docentes_no_universit/es_euskadi/adjuntos/dirgennouniv.csv",
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-14"
  },
  "features": [
   {
@@ -7137,7 +7137,7 @@
    },
    "properties": {
     "nombre": "EMPR Juan de Antxieta",
-    "direccion": "Perdillegi 1 -1º Apdo.127",
+    "direccion": "Soreasu, 1",
     "poblacion": "Azpeitia",
     "municipio": "Azpeitia",
     "codigo_postal": "20730",
@@ -10728,7 +10728,7 @@
    },
    "properties": {
     "nombre": "EIPR Niño Jesús",
-    "direccion": "Ategorrieta, 4",
+    "direccion": "Avenida de Ategorrieta, 4",
     "poblacion": "Donostia / San Sebastián",
     "municipio": "Donostia / San Sebastián",
     "codigo_postal": "20013",

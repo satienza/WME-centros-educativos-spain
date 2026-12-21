@@ -41971,27 +41971,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -3.8214,
-     40.4739
-    ]
-   },
-   "properties": {
-    "nombre": "CPR INF Escuela Montessori Madrid",
-    "direccion": "Calle de Lamiaco, 12",
-    "poblacion": "Madrid",
-    "municipio": "Madrid",
-    "codigo_postal": "28023",
-    "latitud": "40.4739",
-    "longitud": "-3.8214",
-    "tipo_centro": "Centro Privado de Educación Infantil",
-    "codigo": "28056849"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -3.7185,
      40.4451
     ]
@@ -72600,7 +72579,7 @@
     ]
    },
    "properties": {
-    "nombre": "CAU SU MUS Escuela Superior Musical Arts",
+    "nombre": "CAU SU MUS Escuela Superior Musical de Alto Rendimiento Esmar Madrid",
     "direccion": "Calle de López de Hoyos, 168",
     "poblacion": "Madrid",
     "municipio": "Madrid",
@@ -78957,6 +78936,27 @@
     "longitud": "-4.0632",
     "tipo_centro": "Centro Docente Extranjero en España",
     "codigo": "28083543"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.727,
+     40.3881
+    ]
+   },
+   "properties": {
+    "nombre": "CEXTRAN ESP Onyx Hair School",
+    "direccion": "Calle del Camino Viejo de Leganés, 39",
+    "poblacion": "Madrid",
+    "municipio": "Madrid",
+    "codigo_postal": "28019",
+    "latitud": "40.3881",
+    "longitud": "-3.727",
+    "tipo_centro": "Centro Docente Extranjero en España",
+    "codigo": "28083555"
    }
   },
   {
